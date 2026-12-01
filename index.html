@@ -3,7 +3,9 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#f4f1eb" />
 <title>مقابلة تصميم أولية</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
@@ -114,6 +116,84 @@
     .scale-btns { gap: 8px; }
     .start-stats > div { min-width: 90px; padding: 10px 16px; }
   }
+
+  :root {
+    --primary: #68765f; --primary-2: #a86e53;
+    --success: #76866c; --text: #34332e; --muted: #77746c;
+    --border: #e6dfd3; --bg-card: #fffefa;
+  }
+  body {
+    background:
+      radial-gradient(ellipse at 10% 12%, rgba(196, 174, 139, .18), transparent 34%),
+      radial-gradient(ellipse at 92% 88%, rgba(136, 153, 124, .16), transparent 32%),
+      #f4f1eb;
+  }
+  .bg-orbs {
+    background-image:
+      linear-gradient(rgba(104, 118, 95, .045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(104, 118, 95, .045) 1px, transparent 1px);
+    background-size: 48px 48px;
+    opacity: .45;
+  }
+  .orb { filter: blur(96px); opacity: .22; }
+  .orb-1 { background: #d7c6a9; }
+  .orb-2 { background: #c9d1c1; }
+  .orb-3 { background: #d7b6a4; opacity: .12; }
+  .card {
+    border: 1px solid rgba(224, 216, 202, .9);
+    box-shadow: 0 24px 64px rgba(63, 57, 46, .12), 0 2px 8px rgba(63, 57, 46, .04);
+  }
+  h1 { color: #353a32; }
+  .start-icon {
+    width: 76px; height: 76px; display: grid; place-items: center;
+    border: 1px solid #dfe3d8; border-radius: 23px;
+    background: #eef0e9; color: var(--primary);
+  }
+  .start-icon svg { display: block; width: 44px; height: 44px; }
+  .start-stats > div { background: #f8f6f0; }
+  .badge {
+    background: #edf0e8; color: #58674f;
+  }
+  .progress-track { background: #e9e4da; }
+  .progress-fill {
+    background: linear-gradient(90deg, #78866e, #a86e53);
+  }
+  .option {
+    border-width: 1.5px;
+    background: #fffefa;
+  }
+  .option:hover {
+    border-color: #839078; background: #f4f5f0; transform: translateX(-2px);
+  }
+  .option.selected { border-color: var(--primary); background: #eef1e9; }
+  .num { background: #f1eee7; }
+  .option:hover .num, .option.selected .num { background: var(--primary); }
+  .check { border-color: #d9d4c9; }
+  .option.selected .check { background: var(--primary); border-color: var(--primary); }
+  .scale-btn:hover { border-color: var(--primary); color: var(--primary); }
+  .text-input { background: #fffefa; border-color: var(--border); }
+  .text-input:focus { border-color: var(--primary); }
+  .btn-primary {
+    background: linear-gradient(135deg, #68765f, #77856d);
+  }
+  .btn-primary:hover:not(:disabled) {
+    box-shadow: 0 10px 24px rgba(104, 118, 95, .24);
+  }
+  .btn-ghost { background: #f2efe8; color: #4a4942; }
+  .btn-ghost:hover:not(:disabled) { background: #e9e5dc; }
+  .success-icon {
+    background: linear-gradient(135deg, #74846a, #91a083);
+    box-shadow: 0 8px 22px rgba(104, 118, 95, .22);
+  }
+  .brief-item { background: #f8f6f0; }
+  .brief-stage { border-right-color: var(--primary); }
+  .stage-title { color: #5e6d55; }
+  .tag { background: #eef1e9; color: #58674f; border-color: #dce2d4; }
+  .toast {
+    background: #393832;
+    box-shadow: 0 10px 28px rgba(52, 48, 40, .2);
+  }
+  .spinner { border-color: #e9e4da; border-top-color: var(--primary); }
 </style>
 </head>
 <body>
@@ -200,7 +280,15 @@ function showStart() {
   const stageCount = metadata.stages_count || Math.max(...state.tree.questions.map(q => q.stage || 0));
   screen().innerHTML = `
     <div class="card center-card">
-      <div class="start-icon">🏛️</div>
+      <div class="start-icon" aria-hidden="true">
+        <svg viewBox="0 0 64 64" fill="none">
+          <path d="M13 11h38v42H13z" stroke="currentColor" stroke-width="2.5" />
+          <path d="M31 11v23H13M31 34v19M31 34h20" stroke="currentColor" stroke-width="2.5" />
+          <path d="M18 40h8v8h-8z" fill="#b8795b" />
+          <path d="M37 17h9v8h-9z" fill="#d8c8ae" />
+          <path d="M37 40h9v8h-9z" fill="#d8c8ae" />
+        </svg>
+      </div>
       <h1>مقابلة تصميم أولية</h1>
       <p class="muted">
         أسئلة مناسبة لنوع مشروعك واحتياجاتك فقط. تتغير الأسئلة تلقائياً حسب إجاباتك،

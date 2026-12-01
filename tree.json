@@ -1,0 +1,3723 @@
+{
+  "tree_metadata": {
+    "total_questions": 97,
+    "average_user_path_length": 33.5,
+    "minimum_user_path_length": 27,
+    "maximum_user_path_length": 40,
+    "stages_count": 8,
+    "routing_type": "adaptive_branching_tree",
+    "language": "ar",
+    "termination_node": "END",
+    "possible_routes": "6617515843584",
+    "combinatorial_routes": "21294801029561532350976000",
+    "verified": true
+  },
+  "questions": [
+    {
+      "id": "START",
+      "stage": 1,
+      "stage_name": "نوع المشروع",
+      "question_text": "ما نوع المشروع الذي تريد تصميمه أو تجديده؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "START_HOME",
+          "label": "شقة أو دوبلكس أو منزل سكني",
+          "next_question_id": "A_Q2",
+          "visual_tags": [
+            "residential",
+            "apartment",
+            "house"
+          ]
+        },
+        {
+          "option_id": "START_VILLA",
+          "label": "فيلا",
+          "next_question_id": "C_Q1",
+          "visual_tags": [
+            "residential",
+            "villa"
+          ]
+        },
+        {
+          "option_id": "START_OFFICE",
+          "label": "مكتب أو مقر شركة",
+          "next_question_id": "A_Q3",
+          "visual_tags": [
+            "commercial",
+            "office"
+          ]
+        },
+        {
+          "option_id": "START_RETAIL",
+          "label": "محل تجاري أو مطعم أو مقهى",
+          "next_question_id": "A_Q3",
+          "visual_tags": [
+            "commercial",
+            "retail_hospitality"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A_Q2",
+      "stage": 1,
+      "stage_name": "تصنيف المشروع ونطاق العمل",
+      "question_text": "ما هو الغرض من العقار السكني؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "A_Q2_A",
+          "label": "سكن أساسي دائم",
+          "next_question_id": "A_Q4",
+          "visual_tags": [
+            "primary_home"
+          ]
+        },
+        {
+          "option_id": "A_Q2_B",
+          "label": "منزل عطلات / مصيف",
+          "next_question_id": "A_Q4",
+          "visual_tags": [
+            "vacation_home"
+          ]
+        },
+        {
+          "option_id": "A_Q2_C",
+          "label": "استثمار عقاري (للإيجار أو إعادة البيع)",
+          "next_question_id": "A_Q4",
+          "visual_tags": [
+            "investment_property"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A_Q3",
+      "stage": 1,
+      "stage_name": "تصنيف المشروع ونطاق العمل",
+      "question_text": "هل لديك هوية بصرية (Brand Identity) معتمدة للمكان التجاري أو الإداري؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "A_Q3_A",
+          "label": "نعم، توجد هوية بصرية وألوان معتمدة",
+          "next_question_id": "A_Q4",
+          "visual_tags": [
+            "has_brand_identity"
+          ]
+        },
+        {
+          "option_id": "A_Q3_B",
+          "label": "لا، نحتاج اقتراح هوية وألوان من البداية",
+          "next_question_id": "A_Q4",
+          "visual_tags": [
+            "needs_brand_identity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A_Q4",
+      "stage": 1,
+      "stage_name": "تصنيف المشروع ونطاق العمل",
+      "question_text": "ما هي الحالة الإنشائية الحالية للمكان؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "A_Q4_A",
+          "label": "على الطوب الأحمر / محارة (تأسيس من الصفر)",
+          "next_question_id": "A_Q5",
+          "visual_tags": [
+            "core_and_shell",
+            "full_renovation"
+          ]
+        },
+        {
+          "option_id": "A_Q4_B",
+          "label": "نصف تشطيب (يحتاج تعديلات وتكميل)",
+          "next_question_id": "A_Q5",
+          "visual_tags": [
+            "semi_finished",
+            "remodel"
+          ]
+        },
+        {
+          "option_id": "A_Q4_C",
+          "label": "متشطب بالكامل (تعديل ديكور وفرش فقط)",
+          "next_question_id": "A_Q6",
+          "visual_tags": [
+            "finished",
+            "furniture_styling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A_Q5",
+      "stage": 1,
+      "stage_name": "تصنيف المشروع ونطاق العمل",
+      "question_text": "ما هو مستوى التدخل الهندسي والإنشائي المطلوب؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "A_Q5_A",
+          "label": "تعديل معماري شامل (هدم وبناء حوائط وتغيير تقسيمات)",
+          "next_question_id": "A_Q6",
+          "visual_tags": [
+            "structural_changes",
+            "layout_reconfiguration"
+          ]
+        },
+        {
+          "option_id": "A_Q5_B",
+          "label": "تعديل توزيع الكهرباء والسباكة والأسقف فقط بدون هدم",
+          "next_question_id": "A_Q6",
+          "visual_tags": [
+            "mep_and_ceiling",
+            "no_demolition"
+          ]
+        },
+        {
+          "option_id": "A_Q5_C",
+          "label": "تشطيبات سطحية (دهانات، أرضيات، ورق حائط، وتكسيات)",
+          "next_question_id": "A_Q6",
+          "visual_tags": [
+            "surface_finishes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A_Q6",
+      "stage": 1,
+      "stage_name": "تصنيف المشروع ونطاق العمل",
+      "question_text": "ما هي الخدمات المطلوبة من الشركة تحديداً؟",
+      "input_type": "multiple_choice",
+      "options": [
+        {
+          "option_id": "A_Q6_A",
+          "label": "تصميم 2D لتوزيع الأثاث (Space Planning)",
+          "visual_tags": [
+            "service_2d_layout"
+          ]
+        },
+        {
+          "option_id": "A_Q6_B",
+          "label": "تصميم 3D واقعي (3D Visualization)",
+          "visual_tags": [
+            "service_3d_render"
+          ]
+        },
+        {
+          "option_id": "A_Q6_C",
+          "label": "رسومات تنفيذية ومخططات هندسية (Shop Drawings)",
+          "visual_tags": [
+            "service_shop_drawings"
+          ]
+        },
+        {
+          "option_id": "A_Q6_D",
+          "label": "تنفيذ وإشراف هندسي كامل (Turnkey Execution)",
+          "visual_tags": [
+            "service_turnkey"
+          ]
+        }
+      ],
+      "default_next_question_id": "A_Q7"
+    },
+    {
+      "id": "A_Q7",
+      "stage": 2,
+      "stage_name": "البيانات الهندسية والمساحات",
+      "question_text": "كم تبلغ المساحة الإجمالية التقريبية للمشروع (بالمتر المربع)؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "A_Q7_A",
+          "label": "أقل من 100 متر مربع",
+          "next_question_id": "A_Q8",
+          "visual_tags": [
+            "area_under_100"
+          ]
+        },
+        {
+          "option_id": "A_Q7_B",
+          "label": "من 100 إلى 200 متر مربع",
+          "next_question_id": "A_Q8",
+          "visual_tags": [
+            "area_100_200"
+          ]
+        },
+        {
+          "option_id": "A_Q7_C",
+          "label": "من 200 إلى 400 متر مربع",
+          "next_question_id": "A_Q8",
+          "visual_tags": [
+            "area_200_400"
+          ]
+        },
+        {
+          "option_id": "A_Q7_D",
+          "label": "أكبر من 400 متر مربع",
+          "next_question_id": "A_Q8",
+          "visual_tags": [
+            "area_over_400"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A_Q8",
+      "stage": 2,
+      "stage_name": "البيانات الهندسية والمساحات",
+      "question_text": "هل يتوفر لديك مخطط هندسي (AutoCAD) أو رسم كروكي بأبعاد المكان؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "A_Q8_A",
+          "label": "نعم، متوفر ملف AutoCAD أو PDF بأبعاد دقيقة",
+          "next_question_id": "A_SPACE_ROUTER",
+          "visual_tags": [
+            "has_cad_plan"
+          ]
+        },
+        {
+          "option_id": "A_Q8_B",
+          "label": "نعم، يوجد رسم يدوي / كروكي مبدئي",
+          "next_question_id": "A_SPACE_ROUTER",
+          "visual_tags": [
+            "has_hand_sketch"
+          ]
+        },
+        {
+          "option_id": "A_Q8_C",
+          "label": "لا يوجد، نحتاج زيارة رفع مساحي من الشركة",
+          "next_question_id": "A_SPACE_ROUTER",
+          "visual_tags": [
+            "needs_site_measurement"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A_Q9",
+      "stage": 2,
+      "stage_name": "البيانات الهندسية والمساحات",
+      "question_text": "ما هي الفراغات المطلوب تصميمها ضمن هذا المشروع؟",
+      "input_type": "multiple_choice",
+      "options": [
+        {
+          "option_id": "A_Q9_A",
+          "label": "ريسبشن / صالة معيشة وسفرة",
+          "visual_tags": [
+            "space_living_dining"
+          ]
+        },
+        {
+          "option_id": "A_Q9_B",
+          "label": "غرفة نوم رئيسية (Master Bedroom)",
+          "visual_tags": [
+            "space_master_bedroom"
+          ]
+        },
+        {
+          "option_id": "A_Q9_C",
+          "label": "غرف نوم أطفال / ضيوف",
+          "visual_tags": [
+            "space_kids_guest_rooms"
+          ]
+        },
+        {
+          "option_id": "A_Q9_D",
+          "label": "مطبخ (Kitchen)",
+          "visual_tags": [
+            "space_kitchen"
+          ]
+        },
+        {
+          "option_id": "A_Q9_E",
+          "label": "حمامات (Bathrooms)",
+          "visual_tags": [
+            "space_bathrooms"
+          ]
+        },
+        {
+          "option_id": "A_Q9_F",
+          "label": "تراس / روف / حديقة خارجية",
+          "visual_tags": [
+            "space_outdoor"
+          ]
+        }
+      ],
+      "default_next_question_id": "A_Q10"
+    },
+    {
+      "id": "A_Q10",
+      "stage": 2,
+      "stage_name": "البيانات الهندسية والمساحات",
+      "question_text": "هل توجد أي قيود إنشائية أو عوائق ثابتة في المكان يجب مراعاتها؟",
+      "input_type": "multiple_choice",
+      "options": [
+        {
+          "option_id": "A_Q10_A",
+          "label": "أعمدة خرسانية أو كمرات ساقطة في منتصف الفراغ",
+          "visual_tags": [
+            "constraint_columns_beams"
+          ]
+        },
+        {
+          "option_id": "A_Q10_B",
+          "label": "سقف منخفض (أقل من 2.70 متر)",
+          "visual_tags": [
+            "constraint_low_ceiling"
+          ]
+        },
+        {
+          "option_id": "A_Q10_C",
+          "label": "ضعف الإضاءة الطبيعية أو قلة الشبابيك",
+          "visual_tags": [
+            "constraint_low_natural_light"
+          ]
+        },
+        {
+          "option_id": "A_Q10_D",
+          "label": "ممنوع تعديل أماكن السباكة أو الواجهات الخارجية",
+          "visual_tags": [
+            "constraint_fixed_plumbing_facade"
+          ]
+        },
+        {
+          "option_id": "A_Q10_E",
+          "label": "لا توجد قيود خاصة",
+          "visual_tags": [
+            "no_constraints"
+          ]
+        }
+      ],
+      "default_next_question_id": "A_Q11"
+    },
+    {
+      "id": "A_Q11",
+      "stage": 3,
+      "stage_name": "الهوية البصرية والأسلوب التصميمي",
+      "question_text": "ما هو الطراز التصميمي (Design Style) الأقرب لذوقك؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "A_Q11_A",
+          "label": "مودرن بسيط (Modern / Minimalist)",
+          "next_question_id": "A_Q12",
+          "visual_tags": [
+            "style_modern_minimalist"
+          ]
+        },
+        {
+          "option_id": "A_Q11_B",
+          "label": "نيو كلاسيك (Neo-Classic)",
+          "next_question_id": "A_Q12",
+          "visual_tags": [
+            "style_neoclassic"
+          ]
+        },
+        {
+          "option_id": "A_Q11_C",
+          "label": "معاصر فخم (Contemporary Luxury)",
+          "next_question_id": "A_Q12",
+          "visual_tags": [
+            "style_contemporary_luxury"
+          ]
+        },
+        {
+          "option_id": "A_Q11_D",
+          "label": "بوهيمي / دافئ (Bohemian / Japandi)",
+          "next_question_id": "A_Q12",
+          "visual_tags": [
+            "style_boho_japandi"
+          ]
+        },
+        {
+          "option_id": "A_Q11_E",
+          "label": "صناعي (Industrial)",
+          "next_question_id": "A_Q12",
+          "visual_tags": [
+            "style_industrial"
+          ]
+        },
+        {
+          "option_id": "A_Q11_F",
+          "label": "كلاسيك تقليدي (Classic)",
+          "next_question_id": "A_Q12",
+          "visual_tags": [
+            "style_classic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A_Q12",
+      "stage": 3,
+      "stage_name": "الهوية البصرية والأسلوب التصميمي",
+      "question_text": "ما هي لوحة الألوان (Color Palette) التي تفضلها في التصميم؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "A_Q12_A",
+          "label": "ألوان محايدة فاتحة (أبيض، بيج، أوف وايت، جريج)",
+          "next_question_id": "A_Q13",
+          "visual_tags": [
+            "palette_warm_neutrals"
+          ]
+        },
+        {
+          "option_id": "A_Q12_B",
+          "label": "ألوان ترابية دافئة (بني، جملي، تيراكوتا، أخضر زيتوني)",
+          "next_question_id": "A_Q13",
+          "visual_tags": [
+            "palette_earthy_tones"
+          ]
+        },
+        {
+          "option_id": "A_Q12_C",
+          "label": "ألوان داكنة وجريئة (أسود، رمادي غامق، كحلي، زمردي)",
+          "next_question_id": "A_Q13",
+          "visual_tags": [
+            "palette_dark_moody"
+          ]
+        },
+        {
+          "option_id": "A_Q12_D",
+          "label": "أبيض وأسود مع لمسات معدنية (ذهبي أو أسود مطفي)",
+          "next_question_id": "A_Q13",
+          "visual_tags": [
+            "palette_monochrome_metallic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A_Q13",
+      "stage": 3,
+      "stage_name": "الهوية البصرية والأسلوب التصميمي",
+      "question_text": "ما هو الإحساس العام (Mood & Atmosphere) الذي تريد أن تشعر به في المكان؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "A_Q13_A",
+          "label": "هادئ ومريح ومشرق",
+          "next_question_id": "A_Q14",
+          "visual_tags": [
+            "mood_calm_airy"
+          ]
+        },
+        {
+          "option_id": "A_Q13_B",
+          "label": "دافئ وحميمي (Cozy)",
+          "next_question_id": "A_Q14",
+          "visual_tags": [
+            "mood_warm_cozy"
+          ]
+        },
+        {
+          "option_id": "A_Q13_C",
+          "label": "فخم وراقي (فندقي)",
+          "next_question_id": "A_Q14",
+          "visual_tags": [
+            "mood_hotel_luxury"
+          ]
+        },
+        {
+          "option_id": "A_Q13_D",
+          "label": "عملي وحيوي وعصري",
+          "next_question_id": "A_Q14",
+          "visual_tags": [
+            "mood_energetic_functional"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A_Q14",
+      "stage": 3,
+      "stage_name": "الهوية البصرية والأسلوب التصميمي",
+      "question_text": "هل هناك ألوان أو خامات أو عناصر تصميمية تكرهها وتمنع استخدامها تماماً (Don'ts)؟",
+      "input_type": "multiple_choice",
+      "options": [
+        {
+          "option_id": "A_Q14_A",
+          "label": "الأسطح اللامعة جداً والرخام اللامع",
+          "visual_tags": [
+            "avoid_glossy_surfaces"
+          ]
+        },
+        {
+          "option_id": "A_Q14_B",
+          "label": "الكرانيش والزخارف الجبسية الكثيرة",
+          "visual_tags": [
+            "avoid_heavy_moldings"
+          ]
+        },
+        {
+          "option_id": "A_Q14_C",
+          "label": "الألوان الصارخة أو النقوش الكثيرة",
+          "visual_tags": [
+            "avoid_loud_patterns"
+          ]
+        },
+        {
+          "option_id": "A_Q14_D",
+          "label": "الإكسسوارات الذهبية اللامعة",
+          "visual_tags": [
+            "avoid_shiny_gold"
+          ]
+        },
+        {
+          "option_id": "A_Q14_E",
+          "label": "لا توجد ممنوعات محددة، منفتح على اقتراحات المصمم",
+          "visual_tags": [
+            "open_to_ideas"
+          ]
+        }
+      ],
+      "default_next_question_id": "A_Q15"
+    },
+    {
+      "id": "A_Q15",
+      "stage": 4,
+      "stage_name": "الخامات والتشطيبات",
+      "question_text": "ما نوع الأرضيات المفضل للمساحات الرئيسية بالمشروع؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "A_Q15_A",
+          "label": "بورسلين كبير المقاس (شكل رخام أو حجر)",
+          "next_question_id": "A_Q16",
+          "visual_tags": [
+            "floor_large_porcelain"
+          ]
+        },
+        {
+          "option_id": "A_Q15_B",
+          "label": "رخام طبيعي",
+          "next_question_id": "A_Q16",
+          "visual_tags": [
+            "floor_natural_marble"
+          ]
+        },
+        {
+          "option_id": "A_Q15_C",
+          "label": "خشب طبيعي / باركيه / HDF",
+          "next_question_id": "A_Q16",
+          "visual_tags": [
+            "floor_wood_hdf"
+          ]
+        },
+        {
+          "option_id": "A_Q15_D",
+          "label": "الأرضيات الحالية ستبقى كما هي ولن تتغير",
+          "next_question_id": "A_Q17",
+          "visual_tags": [
+            "floor_keep_existing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A_Q16",
+      "stage": 4,
+      "stage_name": "الخامات والتشطيبات",
+      "question_text": "ما نوع تشطيب الحوائط المفضل لديك؟",
+      "input_type": "multiple_choice",
+      "options": [
+        {
+          "option_id": "A_Q16_A",
+          "label": "دهانات سادة بألوان هادئة",
+          "visual_tags": [
+            "wall_plain_paint"
+          ]
+        },
+        {
+          "option_id": "A_Q16_B",
+          "label": "تجاليد خشبية (Wood Slats / Panelling)",
+          "visual_tags": [
+            "wall_wood_cladding"
+          ]
+        },
+        {
+          "option_id": "A_Q16_C",
+          "label": "بانوهات وبروزات كلاسيكية (Wainscoting)",
+          "visual_tags": [
+            "wall_wainscoting"
+          ]
+        },
+        {
+          "option_id": "A_Q16_D",
+          "label": "بديل رخام أو حجر ديكوري",
+          "visual_tags": [
+            "wall_marble_stone_accent"
+          ]
+        },
+        {
+          "option_id": "A_Q16_E",
+          "label": "ورق حائط (Wallpaper)",
+          "visual_tags": [
+            "wall_wallpaper"
+          ]
+        }
+      ],
+      "default_next_question_id": "A_Q17"
+    },
+    {
+      "id": "A_Q17",
+      "stage": 4,
+      "stage_name": "الخامات والتشطيبات",
+      "question_text": "ما هو أسلوب تصميم الأسقف والإضاءة الذي تفضله؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "A_Q17_A",
+          "label": "سقف فلات بسيط مع إضاءة مخفية (Shadow Gap) وسبوتات",
+          "next_question_id": "A_Q18",
+          "visual_tags": [
+            "ceiling_flat_shadow_gap"
+          ]
+        },
+        {
+          "option_id": "A_Q17_B",
+          "label": "جبس بورد متعدد المستويات مع نجف وإضاءة ديكورية",
+          "next_question_id": "A_Q18",
+          "visual_tags": [
+            "ceiling_multilevel_gypsum"
+          ]
+        },
+        {
+          "option_id": "A_Q17_C",
+          "label": "إضاءة حديثة بنظام المسارات المغناطيسية (Magnetic Track Light)",
+          "next_question_id": "A_Q18",
+          "visual_tags": [
+            "ceiling_magnetic_track"
+          ]
+        },
+        {
+          "option_id": "A_Q17_D",
+          "label": "الإبقاء على السقف الحالي كما هو",
+          "next_question_id": "A_Q18",
+          "visual_tags": [
+            "ceiling_keep_existing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A_Q18",
+      "stage": 5,
+      "stage_name": "الأثاث والاحتياجات الوظيفية",
+      "question_text": "ما وضع الأثاث والتجهيزات الحالية في المشروع؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "A_Q18_A",
+          "label": "شراء أو تصنيع الأثاث والتجهيزات الجديدة بالكامل",
+          "next_question_id": "A_FURNITURE_ROUTER",
+          "visual_tags": [
+            "furniture_all_new"
+          ]
+        },
+        {
+          "option_id": "A_Q18_B",
+          "label": "دمج الموجود حالياً مع قطع أو تجهيزات جديدة",
+          "next_question_id": "A_FURNITURE_ROUTER",
+          "visual_tags": [
+            "furniture_mix_existing_new"
+          ]
+        },
+        {
+          "option_id": "A_Q18_C",
+          "label": "إعادة توزيع وتنسيق الموجود فقط",
+          "next_question_id": "A_FURNITURE_ROUTER",
+          "visual_tags": [
+            "furniture_restyle_existing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A_Q19",
+      "stage": 5,
+      "stage_name": "الأثاث والاحتياجات الوظيفية",
+      "question_text": "ما هي قطع الأثاث الحالية التي يجب الاحتفاظ بها ودمجها في التصميم الجديد؟",
+      "input_type": "multiple_choice",
+      "options": [
+        {
+          "option_id": "A_Q19_A",
+          "label": "طقم الانتريه / الركنة (Sofa)",
+          "visual_tags": [
+            "keep_sofa"
+          ]
+        },
+        {
+          "option_id": "A_Q19_B",
+          "label": "طاولة السفرة والكراسي (Dining Set)",
+          "visual_tags": [
+            "keep_dining"
+          ]
+        },
+        {
+          "option_id": "A_Q19_C",
+          "label": "غرفة النوم الرئيسية",
+          "visual_tags": [
+            "keep_master_bed"
+          ]
+        },
+        {
+          "option_id": "A_Q19_D",
+          "label": "قطع أنتيك أو لوحات فنية أو سجاد خاص",
+          "visual_tags": [
+            "keep_antiques_art"
+          ]
+        },
+        {
+          "option_id": "A_Q19_E",
+          "label": "أجهزة كهربائية كبيرة (تلفزيون كبير، بيانو، ثلاجة)",
+          "visual_tags": [
+            "keep_appliances"
+          ]
+        }
+      ],
+      "default_next_question_id": "A_PRIORITY_ROUTER"
+    },
+    {
+      "id": "A_Q20",
+      "stage": 5,
+      "stage_name": "الأثاث والاحتياجات الوظيفية",
+      "question_text": "ما هي أولوياتك الوظيفية في تصميم الأثاث وتوزيعه؟",
+      "input_type": "multiple_choice",
+      "options": [
+        {
+          "option_id": "A_Q20_A",
+          "label": "توفير مساحات تخزين ذكية ومخفية بأكبر قدر ممكن",
+          "visual_tags": [
+            "priority_max_storage"
+          ]
+        },
+        {
+          "option_id": "A_Q20_B",
+          "label": "الراحة القصوى والجلوس المريح للاستخدام اليومي المكثف",
+          "visual_tags": [
+            "priority_comfort"
+          ]
+        },
+        {
+          "option_id": "A_Q20_C",
+          "label": "تخصيص ركن للعمل أو الدراسة من المنزل (Home Office)",
+          "visual_tags": [
+            "priority_home_office"
+          ]
+        },
+        {
+          "option_id": "A_Q20_D",
+          "label": "سهولة التنظيف وخامات مقاومة للبقع",
+          "visual_tags": [
+            "priority_easy_maintenance"
+          ]
+        },
+        {
+          "option_id": "A_Q20_E",
+          "label": "إمكانية استضافة عدد كبير من الضيوف",
+          "visual_tags": [
+            "priority_hosting_guests"
+          ]
+        }
+      ],
+      "default_next_question_id": "A_USERS_ROUTER"
+    },
+    {
+      "id": "A_Q21",
+      "stage": 6,
+      "stage_name": "المتطلبات الخاصة وأسلوب الحياة",
+      "question_text": "من هم المستخدمون الدائمون للمسكن؟",
+      "input_type": "multiple_choice",
+      "options": [
+        {
+          "option_id": "A_Q21_A",
+          "label": "فرد واحد أو زوجان بدون أطفال",
+          "visual_tags": [
+            "occupants_adults_only"
+          ]
+        },
+        {
+          "option_id": "A_Q21_B",
+          "label": "عائلة لديها أطفال صغار (تحتاج إلى أمان وخامات عملية)",
+          "visual_tags": [
+            "occupants_young_kids"
+          ]
+        },
+        {
+          "option_id": "A_Q21_C",
+          "label": "وجود كبار سن (يحتاجون إلى سهولة حركة وإضاءة مناسبة)",
+          "visual_tags": [
+            "occupants_elderly"
+          ]
+        },
+        {
+          "option_id": "A_Q21_D",
+          "label": "وجود حيوانات أليفة",
+          "visual_tags": [
+            "occupants_pets"
+          ]
+        }
+      ],
+      "default_next_question_id": "A_Q22"
+    },
+    {
+      "id": "A_Q22",
+      "stage": 6,
+      "stage_name": "المتطلبات الخاصة وأسلوب الحياة",
+      "question_text": "هل ترغب في دمج أنظمة ذكية أو تقنيات حديثة في المكان؟",
+      "input_type": "multiple_choice",
+      "options": [
+        {
+          "option_id": "A_Q22_A",
+          "label": "نظام ذكي للتحكم في الإضاءة والستائر أو الأجهزة",
+          "visual_tags": [
+            "tech_smart_home"
+          ]
+        },
+        {
+          "option_id": "A_Q22_B",
+          "label": "تكييف مركزي أو مخفي",
+          "visual_tags": [
+            "tech_concealed_ac"
+          ]
+        },
+        {
+          "option_id": "A_Q22_C",
+          "label": "نظام صوتي مدمج",
+          "visual_tags": [
+            "tech_sound_system"
+          ]
+        },
+        {
+          "option_id": "A_Q22_D",
+          "label": "لا نحتاج إلى أنظمة ذكية إضافية",
+          "visual_tags": [
+            "tech_standard"
+          ]
+        }
+      ],
+      "default_next_question_id": "A_POST_TECH_ROUTER"
+    },
+    {
+      "id": "A_Q23",
+      "stage": 7,
+      "stage_name": "تفاصيل المطبخ والحمامات",
+      "question_text": "هل يشمل المشروع تصميم أو تجديد المطبخ؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "A_Q23_A",
+          "label": "نعم، تصميم مطبخ جديد بالكامل",
+          "next_question_id": "A_Q24",
+          "visual_tags": [
+            "kitchen_included"
+          ]
+        },
+        {
+          "option_id": "A_Q23_B",
+          "label": "لا، المطبخ خارج نطاق العمل",
+          "next_question_id": "A_Q26",
+          "visual_tags": [
+            "kitchen_excluded"
+          ]
+        }
+      ],
+      "ask_if": {
+        "question_id": "START",
+        "any_option_ids": [
+          "START_HOME"
+        ]
+      },
+      "default_next_question_id": "A_Q27"
+    },
+    {
+      "id": "A_Q24",
+      "stage": 7,
+      "stage_name": "تفاصيل المطبخ والحمامات",
+      "question_text": "ما تخطيط المطبخ الذي تفضله؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "A_Q24_A",
+          "label": "مطبخ مفتوح على الريسبشن (American Kitchen) مع بار",
+          "next_question_id": "KITCHEN_LAYOUT_ROUTER",
+          "visual_tags": [
+            "kitchen_open_american"
+          ]
+        },
+        {
+          "option_id": "A_Q24_B",
+          "label": "مطبخ مغلق بالكامل",
+          "next_question_id": "KITCHEN_LAYOUT_ROUTER",
+          "visual_tags": [
+            "kitchen_closed"
+          ]
+        },
+        {
+          "option_id": "A_Q24_C",
+          "label": "مطبخ بجزيرة وسطية (Island Kitchen)",
+          "next_question_id": "KITCHEN_LAYOUT_ROUTER",
+          "visual_tags": [
+            "kitchen_island"
+          ]
+        },
+        {
+          "option_id": "A_Q24_D",
+          "label": "حسب ما تسمح به المساحة واقتراح المهندس",
+          "next_question_id": "KITCHEN_LAYOUT_ROUTER",
+          "visual_tags": [
+            "kitchen_designer_choice"
+          ]
+        }
+      ],
+      "default_next_question_id": "A_Q25"
+    },
+    {
+      "id": "A_Q25",
+      "stage": 7,
+      "stage_name": "تفاصيل المطبخ والحمامات",
+      "question_text": "ما هي الخامات والتجهيزات المطلوبة في المطبخ؟",
+      "input_type": "multiple_choice",
+      "options": [
+        {
+          "option_id": "A_Q25_A",
+          "label": "أجهزة مدمجة بالكامل (Built-in Appliances)",
+          "visual_tags": [
+            "kitchen_builtin_appliances"
+          ]
+        },
+        {
+          "option_id": "A_Q25_B",
+          "label": "أسطح عمل من الكوارتز أو الجرانيت أو الكوريان",
+          "visual_tags": [
+            "kitchen_quartz_countertop"
+          ]
+        },
+        {
+          "option_id": "A_Q25_C",
+          "label": "خزائن مودرن مطفية (Matte / HPL / PolyLac)",
+          "visual_tags": [
+            "kitchen_modern_cabinets"
+          ]
+        },
+        {
+          "option_id": "A_Q25_D",
+          "label": "خزائن خشب طبيعي أو نيو كلاسيك",
+          "visual_tags": [
+            "kitchen_wood_cabinets"
+          ]
+        }
+      ],
+      "default_next_question_id": "A_Q26",
+      "ask_if": {
+        "question_id": "START",
+        "any_option_ids": [
+          "START_HOME"
+        ]
+      }
+    },
+    {
+      "id": "A_Q26",
+      "stage": 7,
+      "stage_name": "تفاصيل المطبخ والحمامات",
+      "question_text": "بالنسبة للحمامات، ما هي التجهيزات الصحية المفضلة؟",
+      "input_type": "multiple_choice",
+      "options": [
+        {
+          "option_id": "A_Q26_A",
+          "label": "كابينة شاور زجاجية (Walk-in Shower)",
+          "visual_tags": [
+            "bath_walkin_shower"
+          ]
+        },
+        {
+          "option_id": "A_Q26_B",
+          "label": "بانيو قائم بذاته (Freestanding Tub) أو جاكوزي",
+          "visual_tags": [
+            "bath_freestanding_tub"
+          ]
+        },
+        {
+          "option_id": "A_Q26_C",
+          "label": "قواعد صحية معلقة وخلاطات دفن في الحائط",
+          "visual_tags": [
+            "bath_wall_hung_concealed"
+          ]
+        },
+        {
+          "option_id": "A_Q26_D",
+          "label": "الحمامات خارج نطاق التصميم",
+          "visual_tags": [
+            "bath_excluded"
+          ]
+        }
+      ],
+      "default_next_question_id": "A_Q27",
+      "ask_if": {
+        "question_id": "START",
+        "any_option_ids": [
+          "START_HOME"
+        ]
+      }
+    },
+    {
+      "id": "A_Q27",
+      "stage": 8,
+      "stage_name": "الميزانية والجدول الزمني واعتماد القرار",
+      "question_text": "ما هو مستوى التشطيب والميزانية التقديرية المرصودة للمشروع؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "A_Q27_A",
+          "label": "اقتصادي وعملي (توفير التكلفة مع جودة مقبولة)",
+          "next_question_id": "A_Q28",
+          "visual_tags": [
+            "budget_economy"
+          ]
+        },
+        {
+          "option_id": "A_Q27_B",
+          "label": "متوسط (توازن بين الجودة والسعر)",
+          "next_question_id": "A_Q28",
+          "visual_tags": [
+            "budget_mid_range"
+          ]
+        },
+        {
+          "option_id": "A_Q27_C",
+          "label": "فوق المتوسط (خامات عالية الجودة وتفاصيل مميزة)",
+          "next_question_id": "A_Q28",
+          "visual_tags": [
+            "budget_upper_mid"
+          ]
+        },
+        {
+          "option_id": "A_Q27_D",
+          "label": "فاخر VIP (خامات مستوردة وتنفيذ بدون قيود مالية)",
+          "next_question_id": "A_Q28",
+          "visual_tags": [
+            "budget_luxury_vip"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A_Q28",
+      "stage": 8,
+      "stage_name": "الميزانية والجدول الزمني واعتماد القرار",
+      "question_text": "ما هو الإطار الزمني المستهدف للانتهاء من التصميم والتنفيذ؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "A_Q28_A",
+          "label": "عاجل جداً (أقل من شهر للتصميم)",
+          "next_question_id": "A_Q29",
+          "visual_tags": [
+            "timeline_urgent"
+          ]
+        },
+        {
+          "option_id": "A_Q28_B",
+          "label": "متوسط (من شهر إلى 3 أشهر)",
+          "next_question_id": "A_Q29",
+          "visual_tags": [
+            "timeline_1_to_3_months"
+          ]
+        },
+        {
+          "option_id": "A_Q28_C",
+          "label": "مرن (من 3 إلى 6 أشهر أو أكثر)",
+          "next_question_id": "A_Q29",
+          "visual_tags": [
+            "timeline_flexible"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A_Q29",
+      "stage": 8,
+      "stage_name": "الميزانية والجدول الزمني واعتماد القرار",
+      "question_text": "من هو صاحب القرار النهائي لاعتماد التصميمات والتعديلات؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "A_Q29_A",
+          "label": "أنا وحدي صاحب القرار النهائي",
+          "next_question_id": "END",
+          "visual_tags": [
+            "decision_maker_solo"
+          ]
+        },
+        {
+          "option_id": "A_Q29_B",
+          "label": "قرار مشترك بين الزوجين / الشركاء",
+          "next_question_id": "END",
+          "visual_tags": [
+            "decision_maker_joint"
+          ]
+        },
+        {
+          "option_id": "A_Q29_C",
+          "label": "لجنة / إدارة شركة (يتطلب عروض تقديمية رسمية)",
+          "next_question_id": "END",
+          "visual_tags": [
+            "decision_maker_corporate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C_Q1",
+      "stage": 1,
+      "stage_name": "نطاق المشروع والميزانية",
+      "question_text": "ما المساحة التقريبية للفيلا؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "C_Q1_A",
+          "label": "أقل من 200 متر مربع",
+          "next_question_id": "C_Q2",
+          "visual_tags": [
+            "small_villa",
+            "compact_interior",
+            "space_optimization"
+          ]
+        },
+        {
+          "option_id": "C_Q1_B",
+          "label": "من 200 إلى 350 متر مربع",
+          "next_question_id": "C_Q2",
+          "visual_tags": [
+            "medium_villa",
+            "residential_interior"
+          ]
+        },
+        {
+          "option_id": "C_Q1_C",
+          "label": "من 350 إلى 500 متر مربع",
+          "next_question_id": "C_Q2",
+          "visual_tags": [
+            "large_villa",
+            "luxury_residential_interior"
+          ]
+        },
+        {
+          "option_id": "C_Q1_D",
+          "label": "أكثر من 500 متر مربع",
+          "next_question_id": "C_Q2",
+          "visual_tags": [
+            "luxury_mansion",
+            "grand_interior",
+            "large_scale_design"
+          ]
+        },
+        {
+          "option_id": "C_Q1_E",
+          "label": "لم يتم تحديد المساحة بعد",
+          "next_question_id": "C_Q2",
+          "visual_tags": [
+            "conceptual_design",
+            "flexible_layout"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C_Q2",
+      "stage": 1,
+      "stage_name": "نطاق المشروع والميزانية",
+      "question_text": "ما الحالة الحالية للمبنى، وما نطاق العمل المطلوب؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "C_Q2_A",
+          "label": "أرض فضاء ونحتاج إلى تصميم الفيلا بالكامل",
+          "next_question_id": "D_Q4",
+          "visual_tags": [
+            "new_building_design",
+            "architectural_concept",
+            "custom_villa"
+          ]
+        },
+        {
+          "option_id": "C_Q2_B",
+          "label": "مبنى على الطوب الأحمر ويحتاج إلى تشطيب كامل",
+          "next_question_id": "D_Q4",
+          "visual_tags": [
+            "full_interior_finishing",
+            "bare_structure",
+            "custom_layout"
+          ]
+        },
+        {
+          "option_id": "C_Q2_C",
+          "label": "مبنى متشطب ويحتاج إلى تصميم داخلي وفرش",
+          "next_question_id": "G_Q2",
+          "visual_tags": [
+            "interior_styling",
+            "furniture_design",
+            "finished_residential_space"
+          ]
+        },
+        {
+          "option_id": "C_Q2_D",
+          "label": "فيلا قائمة وتحتاج إلى تجديد شامل",
+          "next_question_id": "G_Q2",
+          "visual_tags": [
+            "full_interior_renovation",
+            "modernization",
+            "residential_remodel"
+          ]
+        },
+        {
+          "option_id": "C_Q2_E",
+          "label": "تعديل بعض الغرف أو الفراغات فقط",
+          "next_question_id": "C_Q7",
+          "visual_tags": [
+            "partial_renovation",
+            "selective_interior_remodel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C_Q7",
+      "stage": 1,
+      "stage_name": "نطاق المشروع والميزانية",
+      "question_text": "أي فراغات تريد تطويرها ضمن المشروع؟",
+      "input_type": "multiple_choice",
+      "options": [
+        {
+          "option_id": "C_Q7_A",
+          "label": "الريسبشن والمعيشة",
+          "visual_tags": [
+            "living_room",
+            "reception_area"
+          ]
+        },
+        {
+          "option_id": "C_Q7_B",
+          "label": "غرف النوم",
+          "visual_tags": [
+            "bedroom_interior"
+          ]
+        },
+        {
+          "option_id": "C_Q7_C",
+          "label": "المطبخ والحمامات",
+          "visual_tags": [
+            "kitchen_design",
+            "bathroom_design"
+          ]
+        },
+        {
+          "option_id": "C_Q7_D",
+          "label": "المداخل والممرات والسلالم",
+          "visual_tags": [
+            "entrance_design",
+            "corridor_design",
+            "staircase_design"
+          ]
+        },
+        {
+          "option_id": "C_Q7_E",
+          "label": "جميع الفراغات",
+          "visual_tags": [
+            "whole_house_interior_design"
+          ]
+        }
+      ],
+      "default_next_question_id": "G_Q2"
+    },
+    {
+      "id": "D_Q4",
+      "stage": 1,
+      "stage_name": "نطاق المشروع والميزانية",
+      "question_text": "ما مستوى ميزانية التشطيب والفرش التقريبي؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "D_Q4_A",
+          "label": "اقتصادي وعملي",
+          "next_question_id": "D_Q8",
+          "visual_tags": [
+            "budget_economy"
+          ]
+        },
+        {
+          "option_id": "D_Q4_B",
+          "label": "متوسط ومتوازن",
+          "next_question_id": "D_Q8",
+          "visual_tags": [
+            "budget_midrange"
+          ]
+        },
+        {
+          "option_id": "D_Q4_C",
+          "label": "مرتفع بخامات وتفاصيل مميزة",
+          "next_question_id": "D_Q8",
+          "visual_tags": [
+            "budget_premium"
+          ]
+        },
+        {
+          "option_id": "D_Q4_D",
+          "label": "فاخر جداً",
+          "next_question_id": "D_Q8",
+          "visual_tags": [
+            "budget_luxury"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q7",
+      "stage": 1,
+      "stage_name": "نطاق المشروع والميزانية",
+      "question_text": "ما هو الجدول الزمني المتوقع للمشروع؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "D_Q7_A",
+          "label": "عاجل (أقل من 3 أشهر)",
+          "next_question_id": "D_Q9",
+          "visual_tags": [
+            "fast_track",
+            "urgent_timeline"
+          ]
+        },
+        {
+          "option_id": "D_Q7_B",
+          "label": "متوسط (3-6 أشهر)",
+          "next_question_id": "D_Q9",
+          "visual_tags": [
+            "standard_timeline"
+          ]
+        },
+        {
+          "option_id": "D_Q7_C",
+          "label": "مرن (6-12 شهر)",
+          "next_question_id": "D_Q9",
+          "visual_tags": [
+            "flexible_timeline",
+            "detailed_planning"
+          ]
+        },
+        {
+          "option_id": "D_Q7_D",
+          "label": "غير محدد (حسب التصميم)",
+          "next_question_id": "D_Q9",
+          "visual_tags": [
+            "open_timeline"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q8",
+      "stage": 1,
+      "stage_name": "نطاق المشروع والميزانية",
+      "question_text": "ما هي أولوية التصميم الأهم بالنسبة لك؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "D_Q8_A",
+          "label": "الوظيفة والعملية",
+          "next_question_id": "D_Q7",
+          "visual_tags": [
+            "function_first",
+            "practical_layout"
+          ]
+        },
+        {
+          "option_id": "D_Q8_B",
+          "label": "الجمال والهوية البصرية",
+          "next_question_id": "D_Q7",
+          "visual_tags": [
+            "aesthetic_first",
+            "visual_identity"
+          ]
+        },
+        {
+          "option_id": "D_Q8_C",
+          "label": "الالتزام بالميزانية",
+          "next_question_id": "D_Q7",
+          "visual_tags": [
+            "budget_first",
+            "cost_control"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q9",
+      "stage": 1,
+      "stage_name": "نطاق المشروع والميزانية",
+      "question_text": "هل توجد قيود على الموقع أو الأرض يجب مراعاتها؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "D_Q9_A",
+          "label": "نعم، توجد قيود (مساحة، ارتدادات، واجهة)",
+          "next_question_id": "D_Q10",
+          "visual_tags": [
+            "site_constraints",
+            "setbacks",
+            "narrow_plot"
+          ]
+        },
+        {
+          "option_id": "D_Q9_B",
+          "label": "لا، الموقع مرن",
+          "next_question_id": "D_Q10",
+          "visual_tags": [
+            "flexible_site",
+            "open_plot"
+          ]
+        },
+        {
+          "option_id": "D_Q9_C",
+          "label": "غير متأكد، أحتاج تقييماً",
+          "next_question_id": "D_Q10",
+          "visual_tags": [
+            "site_assessment",
+            "unknown_constraints"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q10",
+      "stage": 1,
+      "stage_name": "نطاق المشروع والميزانية",
+      "question_text": "هل لديك مخطط معماري معتمد أو تصور مبدئي؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "D_Q10_A",
+          "label": "نعم، مخطط معتمد",
+          "next_question_id": "D_Q11",
+          "visual_tags": [
+            "approved_drawings",
+            "architectural_plan"
+          ]
+        },
+        {
+          "option_id": "D_Q10_B",
+          "label": "لدي تصور مبدئي فقط",
+          "next_question_id": "D_Q11",
+          "visual_tags": [
+            "concept_idea",
+            "preliminary_sketch"
+          ]
+        },
+        {
+          "option_id": "D_Q10_C",
+          "label": "لا، أحتاج تصميماً من الصفر",
+          "next_question_id": "D_Q11",
+          "visual_tags": [
+            "from_scratch",
+            "full_design_service"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q11",
+      "stage": 2,
+      "stage_name": "أسلوب الحياة والوظيفة",
+      "question_text": "كم عدد أفراد الأسرة؟ وكم عدد الأطفال وأعمارهم إن وجدوا؟",
+      "input_type": "short_text",
+      "default_next_question_id": "D_Q12"
+    },
+    {
+      "id": "D_Q12",
+      "stage": 2,
+      "stage_name": "أسلوب الحياة والوظيفة",
+      "question_text": "هل يوجد أطفال في الأسرة؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "D_Q12_A",
+          "label": "لا يوجد أطفال",
+          "next_question_id": "D_Q15",
+          "visual_tags": [
+            "adult_only",
+            "no_kids"
+          ]
+        },
+        {
+          "option_id": "D_Q12_B",
+          "label": "يوجد أطفال صغار (0-10 سنوات)",
+          "next_question_id": "D_Q15",
+          "visual_tags": [
+            "young_children",
+            "child_safety",
+            "play_area"
+          ]
+        },
+        {
+          "option_id": "D_Q12_C",
+          "label": "يوجد مراهقون (11-17 سنة)",
+          "next_question_id": "D_Q15",
+          "visual_tags": [
+            "teenagers",
+            "privacy_needs",
+            "study_area"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q15",
+      "stage": 2,
+      "stage_name": "أسلوب الحياة والوظيفة",
+      "question_text": "ما هي طبيعة الضيافة والاستضافة في المنزل؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "D_Q15_A",
+          "label": "استضافة يومية (مجلس مفتوح)",
+          "next_question_id": "D_Q18",
+          "visual_tags": [
+            "daily_entertaining",
+            "open_majlis",
+            "formal_reception"
+          ]
+        },
+        {
+          "option_id": "D_Q15_B",
+          "label": "استضافة أسبوعية (عائلية)",
+          "next_question_id": "D_Q18",
+          "visual_tags": [
+            "family_gatherings",
+            "weekly_events"
+          ]
+        },
+        {
+          "option_id": "D_Q15_C",
+          "label": "استضافة نادرة (خصوصية عالية)",
+          "next_question_id": "D_Q18",
+          "visual_tags": [
+            "private_lifestyle",
+            "minimal_guest_area"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q18",
+      "stage": 2,
+      "stage_name": "أسلوب الحياة والوظيفة",
+      "question_text": "كيف تفضل التوازن بين الخصوصية وانفتاح الفراغات؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "D_Q18_A",
+          "label": "خصوصية عالية مع فصل واضح بين الأجنحة والغرف",
+          "next_question_id": "D_Q22",
+          "visual_tags": [
+            "high_privacy",
+            "separate_wings",
+            "zoning"
+          ]
+        },
+        {
+          "option_id": "D_Q18_B",
+          "label": "توازن بين مناطق معيشة مفتوحة وغرف خاصة منفصلة",
+          "next_question_id": "D_Q22",
+          "visual_tags": [
+            "balanced_privacy",
+            "open_plan"
+          ]
+        },
+        {
+          "option_id": "D_Q18_C",
+          "label": "انفتاح كامل بين المعيشة والطعام والمطبخ",
+          "next_question_id": "D_Q22",
+          "visual_tags": [
+            "open_concept",
+            "fluid_spaces"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q22",
+      "stage": 2,
+      "stage_name": "أسلوب الحياة والوظيفة",
+      "question_text": "ما هي احتياجات العمل أو الترفيه الإضافية؟",
+      "input_type": "multiple_choice",
+      "default_next_question_id": "D_Q23",
+      "options": [
+        {
+          "option_id": "D_Q22_A",
+          "label": "مكتب منزلي",
+          "visual_tags": [
+            "home_office",
+            "study_room"
+          ]
+        },
+        {
+          "option_id": "D_Q22_B",
+          "label": "صالة رياضية منزلية",
+          "visual_tags": [
+            "home_gym",
+            "fitness_room"
+          ]
+        },
+        {
+          "option_id": "D_Q22_C",
+          "label": "سينما منزلية",
+          "visual_tags": [
+            "home_cinema",
+            "media_room"
+          ]
+        },
+        {
+          "option_id": "D_Q22_D",
+          "label": "مكتبة أو ركن قراءة",
+          "visual_tags": [
+            "library",
+            "reading_nook"
+          ]
+        },
+        {
+          "option_id": "D_Q22_E",
+          "label": "غرفة ألعاب عائلية",
+          "visual_tags": [
+            "game_room",
+            "family_fun"
+          ]
+        },
+        {
+          "option_id": "D_Q22_F",
+          "label": "سبا أو ساونا",
+          "visual_tags": [
+            "spa",
+            "sauna",
+            "wellness"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q23",
+      "stage": 2,
+      "stage_name": "أسلوب الحياة والوظيفة",
+      "question_text": "هل لديك حيوانات أليفة؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "D_Q23_A",
+          "label": "نعم",
+          "next_question_id": "D_Q25",
+          "visual_tags": [
+            "pet_friendly",
+            "durable_materials"
+          ]
+        },
+        {
+          "option_id": "D_Q23_B",
+          "label": "لا",
+          "next_question_id": "D_Q25",
+          "visual_tags": [
+            "no_pets"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q25",
+      "stage": 3,
+      "stage_name": "الهوية البصرية والطراز",
+      "question_text": "ما هو الطراز المعماري المفضل لديك؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "D_Q25_A",
+          "label": "مودرن (خطوط نظيفة وحديثة)",
+          "next_question_id": "D_Q26",
+          "visual_tags": [
+            "modern_style",
+            "clean_lines",
+            "contemporary"
+          ]
+        },
+        {
+          "option_id": "D_Q25_B",
+          "label": "نيو كلاسيك (فخامة كلاسيكية مبسطة)",
+          "next_question_id": "D_Q27",
+          "visual_tags": [
+            "neo_classic",
+            "elegant_details",
+            "symmetry"
+          ]
+        },
+        {
+          "option_id": "D_Q25_C",
+          "label": "مينيماليست (بساطة وتجريد)",
+          "next_question_id": "D_Q28",
+          "visual_tags": [
+            "minimalist",
+            "less_is_more",
+            "clean_spaces"
+          ]
+        },
+        {
+          "option_id": "D_Q25_D",
+          "label": "إكليكتك (مزيج متناغم من الطرازات)",
+          "next_question_id": "D_Q29",
+          "visual_tags": [
+            "eclectic",
+            "mixed_styles",
+            "curated_look"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q26",
+      "stage": 3,
+      "stage_name": "الهوية البصرية والطراز",
+      "question_text": "ما هو الاتجاه المفضل داخل الطراز المودرن؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "D_Q26_A",
+          "label": "مودرن دافئ (خشب وألوان ترابية)",
+          "next_question_id": "D_Q30",
+          "visual_tags": [
+            "warm_modern",
+            "wood_accents",
+            "earthy_tone"
+          ]
+        },
+        {
+          "option_id": "D_Q26_B",
+          "label": "مودرن بارد (زجاج ومعدن وألوان محايدة)",
+          "next_question_id": "D_Q30",
+          "visual_tags": [
+            "cool_modern",
+            "glass_metal",
+            "neutral_palette"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q27",
+      "stage": 3,
+      "stage_name": "الهوية البصرية والطراز",
+      "question_text": "ما هو الاتجاه المفضل داخل النيو كلاسيك؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "D_Q27_A",
+          "label": "نيو كلاسيك خفيف (زخارف بسيطة)",
+          "next_question_id": "D_Q30",
+          "visual_tags": [
+            "light_classic",
+            "subtle_molding"
+          ]
+        },
+        {
+          "option_id": "D_Q27_B",
+          "label": "نيو كلاسيك فخم (زخارف غنية وأعمدة)",
+          "next_question_id": "D_Q30",
+          "visual_tags": [
+            "rich_classic",
+            "columns",
+            "ornate_details"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q28",
+      "stage": 3,
+      "stage_name": "الهوية البصرية والطراز",
+      "question_text": "ما هو الاتجاه المفضل داخل المينيماليست؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "D_Q28_A",
+          "label": "مينيمال دافئ (خشب فاتح وألوان ناعمة)",
+          "next_question_id": "D_Q30",
+          "visual_tags": [
+            "warm_minimal",
+            "light_wood",
+            "soft_tones"
+          ]
+        },
+        {
+          "option_id": "D_Q28_B",
+          "label": "مينيمال بارد (أسمنت وألوان رمادية)",
+          "next_question_id": "D_Q30",
+          "visual_tags": [
+            "cool_minimal",
+            "concrete",
+            "monochrome"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q29",
+      "stage": 3,
+      "stage_name": "الهوية البصرية والطراز",
+      "question_text": "ما هو الاتجاه المفضل داخل الإكليكتك؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "D_Q29_A",
+          "label": "إكليكتك فخم (مزج خامات فاخرة)",
+          "next_question_id": "D_Q30",
+          "visual_tags": [
+            "luxury_eclectic",
+            "mixed_materials",
+            "statement_pieces"
+          ]
+        },
+        {
+          "option_id": "D_Q29_B",
+          "label": "إكليكتك بسيط (مزج خفيف وعملي)",
+          "next_question_id": "D_Q30",
+          "visual_tags": [
+            "simple_eclectic",
+            "casual_mix"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q30",
+      "stage": 3,
+      "stage_name": "الهوية البصرية والطراز",
+      "question_text": "أين تضع نفسك بين الفخامة والبساطة؟",
+      "input_type": "scale_1_to_5",
+      "default_next_question_id": "D_Q31"
+    },
+    {
+      "id": "D_Q31",
+      "stage": 3,
+      "stage_name": "الهوية البصرية والطراز",
+      "question_text": "هل تفضل الأجواء الدافئة أم الباردة؟",
+      "input_type": "scale_1_to_5",
+      "default_next_question_id": "D_Q32"
+    },
+    {
+      "id": "D_Q32",
+      "stage": 3,
+      "stage_name": "الهوية البصرية والطراز",
+      "question_text": "ما رأيك في دمج الداخل بالخارج (نوافذ كبيرة وحدائق)؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "D_Q32_A",
+          "label": "مهم جداً (نوافذ بانورامية وحدائق)",
+          "next_question_id": "D_Q33",
+          "visual_tags": [
+            "indoor_outdoor",
+            "panoramic_windows",
+            "garden_view"
+          ]
+        },
+        {
+          "option_id": "D_Q32_B",
+          "label": "مهم (بعض العناصر)",
+          "next_question_id": "D_Q34",
+          "visual_tags": [
+            "some_outdoor",
+            "terrace"
+          ]
+        },
+        {
+          "option_id": "D_Q32_C",
+          "label": "غير مهم (تركيز على الداخل)",
+          "next_question_id": "D_Q35",
+          "visual_tags": [
+            "inward_focus",
+            "private_interior"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q33",
+      "stage": 3,
+      "stage_name": "الهوية البصرية والطراز",
+      "question_text": "ما هو أسلوب الإضاءة المفضل مع الانفتاح على الخارج؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "D_Q33_A",
+          "label": "إضاءة طبيعية قدر الإمكان",
+          "next_question_id": "D_Q43",
+          "visual_tags": [
+            "natural_light",
+            "skylights",
+            "large_windows"
+          ]
+        },
+        {
+          "option_id": "D_Q33_B",
+          "label": "إضاءة صناعية درامية",
+          "next_question_id": "D_Q43",
+          "visual_tags": [
+            "dramatic_lighting",
+            "chandeliers",
+            "accent_light"
+          ]
+        },
+        {
+          "option_id": "D_Q33_C",
+          "label": "مزيج متوازن",
+          "next_question_id": "D_Q43",
+          "visual_tags": [
+            "balanced_lighting",
+            "layered_light"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q34",
+      "stage": 3,
+      "stage_name": "الهوية البصرية والطراز",
+      "question_text": "ما هو أسلوب الإضاءة المفضل للفراغات الداخلية؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "D_Q34_A",
+          "label": "إضاءة طبيعية",
+          "next_question_id": "D_Q43",
+          "visual_tags": [
+            "natural_light",
+            "daylight"
+          ]
+        },
+        {
+          "option_id": "D_Q34_B",
+          "label": "إضاءة صناعية درامية",
+          "next_question_id": "D_Q43",
+          "visual_tags": [
+            "dramatic_lighting",
+            "feature_light"
+          ]
+        },
+        {
+          "option_id": "D_Q34_C",
+          "label": "مزيج متوازن",
+          "next_question_id": "D_Q43",
+          "visual_tags": [
+            "balanced_lighting",
+            "layered_light"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q35",
+      "stage": 3,
+      "stage_name": "الهوية البصرية والطراز",
+      "question_text": "ما مدى كثافة الديكور والإكسسوارات المفضلة؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "D_Q35_A",
+          "label": "كثيف (لوحات وسجاد وإكسسوارات)",
+          "next_question_id": "D_Q43",
+          "visual_tags": [
+            "maximalist_decor",
+            "art_collection",
+            "layered_accessories"
+          ]
+        },
+        {
+          "option_id": "D_Q35_B",
+          "label": "خفيف (قطع مختارة بعناية)",
+          "next_question_id": "D_Q43",
+          "visual_tags": [
+            "curated_decor",
+            "minimal_accessories"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q43",
+      "stage": 4,
+      "stage_name": "التفاصيل الهندسية والخامات",
+      "question_text": "ما هي الأرضية المفضلة للمساحات الرئيسية؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "D_Q43_A",
+          "label": "رخام فاخر",
+          "next_question_id": "D_Q44",
+          "visual_tags": [
+            "marble_floor",
+            "luxury_flooring",
+            "polished_stone"
+          ]
+        },
+        {
+          "option_id": "D_Q43_B",
+          "label": "بورسلين أو سيراميك",
+          "next_question_id": "D_Q45",
+          "visual_tags": [
+            "porcelain_floor",
+            "practical_flooring"
+          ]
+        },
+        {
+          "option_id": "D_Q43_C",
+          "label": "باركيه خشبي",
+          "next_question_id": "D_Q46",
+          "visual_tags": [
+            "wood_floor",
+            "parquet",
+            "warm_flooring"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q44",
+      "stage": 4,
+      "stage_name": "التفاصيل الهندسية والخامات",
+      "question_text": "ما هو نوع الرخام المفضل؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "D_Q44_A",
+          "label": "رخام إيطالي فاخر",
+          "next_question_id": "D_Q47",
+          "visual_tags": [
+            "italian_marble",
+            "calacatta",
+            "statuary"
+          ]
+        },
+        {
+          "option_id": "D_Q44_B",
+          "label": "رخام محلي أو بديل رخام",
+          "next_question_id": "D_Q47",
+          "visual_tags": [
+            "local_marble",
+            "marble_alternative"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q45",
+      "stage": 4,
+      "stage_name": "التفاصيل الهندسية والخامات",
+      "question_text": "ما هو حجم وشكل البورسلين المفضل؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "D_Q45_A",
+          "label": "ألواح كبيرة (120×240 سم)",
+          "next_question_id": "D_Q47",
+          "visual_tags": [
+            "large_format_tile",
+            "seamless_look"
+          ]
+        },
+        {
+          "option_id": "D_Q45_B",
+          "label": "مقاسات عادية (60×60 أو 80×80)",
+          "next_question_id": "D_Q47",
+          "visual_tags": [
+            "standard_tile",
+            "classic_size"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q46",
+      "stage": 4,
+      "stage_name": "التفاصيل الهندسية والخامات",
+      "question_text": "ما هو نوع الباركيه المفضل؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "D_Q46_A",
+          "label": "باركيه طبيعي (خشب صلب)",
+          "next_question_id": "D_Q47",
+          "visual_tags": [
+            "solid_wood",
+            "natural_parquet"
+          ]
+        },
+        {
+          "option_id": "D_Q46_B",
+          "label": "باركيه هندسي (HDF أو لامينيت)",
+          "next_question_id": "D_Q47",
+          "visual_tags": [
+            "engineered_wood",
+            "laminate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q47",
+      "stage": 4,
+      "stage_name": "التفاصيل الهندسية والخامات",
+      "question_text": "ما هي أرضية غرف النوم المفضلة؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "D_Q47_A",
+          "label": "نفس أرضية المساحات الرئيسية",
+          "next_question_id": "D_Q48",
+          "visual_tags": [
+            "consistent_flooring",
+            "uniform_look"
+          ]
+        },
+        {
+          "option_id": "D_Q47_B",
+          "label": "باركيه أو خشب دافئ",
+          "next_question_id": "D_Q48",
+          "visual_tags": [
+            "warm_bedroom",
+            "wood_floor"
+          ]
+        },
+        {
+          "option_id": "D_Q47_C",
+          "label": "موكيت أو سجاد فاخر",
+          "next_question_id": "D_Q48",
+          "visual_tags": [
+            "carpet",
+            "cozy_bedroom"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q48",
+      "stage": 4,
+      "stage_name": "التفاصيل الهندسية والخامات",
+      "question_text": "ما هو نظام الأسقف المفضل؟",
+      "input_type": "multiple_choice",
+      "default_next_question_id": "D_Q49",
+      "options": [
+        {
+          "option_id": "D_Q48_A",
+          "label": "جبس بورد مسطح",
+          "visual_tags": [
+            "gypsum_flat",
+            "smooth_ceiling"
+          ]
+        },
+        {
+          "option_id": "D_Q48_B",
+          "label": "جبس بورد غائر (Recessed)",
+          "visual_tags": [
+            "gypsum_recessed",
+            "layered_ceiling"
+          ]
+        },
+        {
+          "option_id": "D_Q48_C",
+          "label": "إضاءة مخفية (Cove Light)",
+          "visual_tags": [
+            "cove_lighting",
+            "hidden_light"
+          ]
+        },
+        {
+          "option_id": "D_Q48_D",
+          "label": "كرانيش (Cornice)",
+          "visual_tags": [
+            "crown_molding",
+            "cornice"
+          ]
+        },
+        {
+          "option_id": "D_Q48_E",
+          "label": "أسقف خشبية",
+          "visual_tags": [
+            "wood_ceiling",
+            "timber_ceiling"
+          ]
+        },
+        {
+          "option_id": "D_Q48_F",
+          "label": "خرسانة مكشوفة",
+          "visual_tags": [
+            "exposed_concrete",
+            "raw_ceiling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q49",
+      "stage": 4,
+      "stage_name": "التفاصيل الهندسية والخامات",
+      "question_text": "ما هي معالجة الحوائط المفضلة؟",
+      "input_type": "multiple_choice",
+      "default_next_question_id": "D_Q50",
+      "options": [
+        {
+          "option_id": "D_Q49_A",
+          "label": "دهانات عادية أو ديكورية",
+          "visual_tags": [
+            "paint",
+            "decorative_paint"
+          ]
+        },
+        {
+          "option_id": "D_Q49_B",
+          "label": "ورق جدران",
+          "visual_tags": [
+            "wallpaper",
+            "patterned_wall"
+          ]
+        },
+        {
+          "option_id": "D_Q49_C",
+          "label": "ألواح خشبية (Paneling)",
+          "visual_tags": [
+            "wood_paneling",
+            "wall_wood"
+          ]
+        },
+        {
+          "option_id": "D_Q49_D",
+          "label": "بديل رخام",
+          "visual_tags": [
+            "marble_alternative",
+            "stone_wall"
+          ]
+        },
+        {
+          "option_id": "D_Q49_E",
+          "label": "حجر طبيعي",
+          "visual_tags": [
+            "natural_stone",
+            "stone_cladding"
+          ]
+        },
+        {
+          "option_id": "D_Q49_F",
+          "label": "ألواح ثلاثية الأبعاد",
+          "visual_tags": [
+            "3d_panels",
+            "textured_wall"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q50",
+      "stage": 4,
+      "stage_name": "التفاصيل الهندسية والخامات",
+      "question_text": "ما هو نظام الإضاءة المفضل؟",
+      "input_type": "multiple_choice",
+      "default_next_question_id": "D_Q51",
+      "options": [
+        {
+          "option_id": "D_Q50_A",
+          "label": "سبوتات غائرة",
+          "visual_tags": [
+            "recessed_spots",
+            "downlights"
+          ]
+        },
+        {
+          "option_id": "D_Q50_B",
+          "label": "إضاءة مسارية (Track)",
+          "visual_tags": [
+            "track_lighting",
+            "spotlights"
+          ]
+        },
+        {
+          "option_id": "D_Q50_C",
+          "label": "إضاءة معلقة (Pendant)",
+          "visual_tags": [
+            "pendant_lights",
+            "hanging_light"
+          ]
+        },
+        {
+          "option_id": "D_Q50_D",
+          "label": "ثريات",
+          "visual_tags": [
+            "chandelier",
+            "statement_light"
+          ]
+        },
+        {
+          "option_id": "D_Q50_E",
+          "label": "إضاءة جدارية (Sconce)",
+          "visual_tags": [
+            "wall_sconces",
+            "wall_light"
+          ]
+        },
+        {
+          "option_id": "D_Q50_F",
+          "label": "شرائط LED",
+          "visual_tags": [
+            "led_strips",
+            "linear_light"
+          ]
+        },
+        {
+          "option_id": "D_Q50_G",
+          "label": "أباجورات أرضية",
+          "visual_tags": [
+            "floor_lamps",
+            "standing_light"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q51",
+      "stage": 4,
+      "stage_name": "التفاصيل الهندسية والخامات",
+      "question_text": "هل ترغب في نظام منزل ذكي؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "D_Q51_A",
+          "label": "نعم، متكامل",
+          "next_question_id": "D_Q52",
+          "visual_tags": [
+            "full_smart_home",
+            "automation",
+            "integrated_systems"
+          ]
+        },
+        {
+          "option_id": "D_Q51_B",
+          "label": "نعم، أساسي",
+          "next_question_id": "D_Q56",
+          "visual_tags": [
+            "basic_smart",
+            "lighting_control"
+          ]
+        },
+        {
+          "option_id": "D_Q51_C",
+          "label": "لا، لا أحتاجه",
+          "next_question_id": "D_Q56",
+          "visual_tags": [
+            "traditional_home",
+            "manual_control"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q52",
+      "stage": 4,
+      "stage_name": "التفاصيل الهندسية والخامات",
+      "question_text": "ما هي الأنظمة الذكية التي تهمك؟",
+      "input_type": "multiple_choice",
+      "default_next_question_id": "D_Q56",
+      "options": [
+        {
+          "option_id": "D_Q52_A",
+          "label": "أتمتة الإضاءة",
+          "visual_tags": [
+            "lighting_automation",
+            "smart_light"
+          ]
+        },
+        {
+          "option_id": "D_Q52_B",
+          "label": "تحكم في التكييف",
+          "visual_tags": [
+            "climate_control",
+            "smart_hvac"
+          ]
+        },
+        {
+          "option_id": "D_Q52_C",
+          "label": "ستائر أوتوماتيكية",
+          "visual_tags": [
+            "curtains_automation",
+            "motorized_blinds"
+          ]
+        },
+        {
+          "option_id": "D_Q52_D",
+          "label": "نظام صوتي متعدد المناطق",
+          "visual_tags": [
+            "audio_system",
+            "multiroom_audio"
+          ]
+        },
+        {
+          "option_id": "D_Q52_E",
+          "label": "كاميرات أمنية",
+          "visual_tags": [
+            "security_cameras",
+            "cctv"
+          ]
+        },
+        {
+          "option_id": "D_Q52_F",
+          "label": "أقفال ذكية",
+          "visual_tags": [
+            "smart_locks",
+            "keyless_entry"
+          ]
+        },
+        {
+          "option_id": "D_Q52_G",
+          "label": "تحكم صوتي (Alexa/Google)",
+          "visual_tags": [
+            "voice_control",
+            "smart_assistant"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q56",
+      "stage": 4,
+      "stage_name": "التفاصيل الهندسية والخامات",
+      "question_text": "ما هي خامات الحمامات والمطابخ المفضلة؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "D_Q56_A",
+          "label": "رخام فاخر وأدوات صحية عالية الجودة",
+          "next_question_id": "A_Q24",
+          "visual_tags": [
+            "marble_bathroom",
+            "luxury_fixtures",
+            "premium_kitchen"
+          ]
+        },
+        {
+          "option_id": "D_Q56_B",
+          "label": "بورسلين وأدوات صحية متوسطة",
+          "next_question_id": "A_Q24",
+          "visual_tags": [
+            "porcelain_bathroom",
+            "mid_range_fixtures"
+          ]
+        },
+        {
+          "option_id": "D_Q56_C",
+          "label": "خامات عملية واقتصادية",
+          "next_question_id": "A_Q24",
+          "visual_tags": [
+            "practical_bathroom",
+            "value_fixtures",
+            "economy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q58",
+      "stage": 4,
+      "stage_name": "التفاصيل الهندسية والخامات",
+      "question_text": "ما هي خامة الواجهة الخارجية المفضلة؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "D_Q58_A",
+          "label": "حجر طبيعي",
+          "next_question_id": "D_Q59",
+          "visual_tags": [
+            "stone_facade",
+            "natural_stone",
+            "luxury_exterior"
+          ]
+        },
+        {
+          "option_id": "D_Q58_B",
+          "label": "دهانات أو ستوكو",
+          "next_question_id": "D_Q59",
+          "visual_tags": [
+            "stucco_facade",
+            "painted_exterior"
+          ]
+        },
+        {
+          "option_id": "D_Q58_C",
+          "label": "خشب أو شرائح معدنية",
+          "next_question_id": "D_Q59",
+          "visual_tags": [
+            "wood_facade",
+            "metal_cladding",
+            "modern_exterior"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q59",
+      "stage": 4,
+      "stage_name": "التفاصيل الهندسية والخامات",
+      "question_text": "هل تريد تطوير الحديقة أو المساحات الخارجية؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "D_Q59_A",
+          "label": "نعم، تطوير كامل للحديقة",
+          "next_question_id": "D_Q62",
+          "visual_tags": [
+            "landscape_design",
+            "garden_full",
+            "outdoor_living"
+          ]
+        },
+        {
+          "option_id": "D_Q59_B",
+          "label": "لا، يكفي التشطيب الأساسي",
+          "next_question_id": "D_Q62",
+          "visual_tags": [
+            "basic_outdoor",
+            "no_landscape"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q62",
+      "stage": 4,
+      "stage_name": "التفاصيل الهندسية والخامات",
+      "question_text": "هل تريد وحدات تخزين أو نجارة مخصصة؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "D_Q62_A",
+          "label": "نعم، تخزين ونجارة مخصصة",
+          "next_question_id": "G_Q42",
+          "visual_tags": [
+            "custom_joinery",
+            "built_in_storage",
+            "bespoke_wardrobes"
+          ]
+        },
+        {
+          "option_id": "D_Q62_B",
+          "label": "لا، تخزين قياسي",
+          "next_question_id": "G_Q42",
+          "visual_tags": [
+            "standard_storage",
+            "off_the_shelf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q63",
+      "stage": 5,
+      "stage_name": "الألوان والمحظورات",
+      "question_text": "ما هي مجموعة الألوان الأساسية المفضلة؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "D_Q63_A",
+          "label": "ألوان محايدة (أبيض، بيج، رمادي فاتح)",
+          "next_question_id": "D_Q64",
+          "visual_tags": [
+            "neutral_palette",
+            "white_beige",
+            "light_gray"
+          ]
+        },
+        {
+          "option_id": "D_Q63_B",
+          "label": "ألوان ترابية دافئة (بني، تيراكوتا، كريمي)",
+          "next_question_id": "D_Q65",
+          "visual_tags": [
+            "earthy_tones",
+            "warm_browns",
+            "terracotta"
+          ]
+        },
+        {
+          "option_id": "D_Q63_C",
+          "label": "ألوان داكنة (أسود، كحلي، أخضر داكن)",
+          "next_question_id": "D_Q66",
+          "visual_tags": [
+            "dark_palette",
+            "black_navy",
+            "moody_colors"
+          ]
+        },
+        {
+          "option_id": "D_Q63_D",
+          "label": "ألوان جريئة ومتنوعة",
+          "next_question_id": "D_Q67",
+          "visual_tags": [
+            "bold_colors",
+            "vibrant_palette"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q64",
+      "stage": 5,
+      "stage_name": "الألوان والمحظورات",
+      "question_text": "ما هي الألوان الثانوية المفضلة مع المحايدة؟",
+      "input_type": "multiple_choice",
+      "default_next_question_id": "G_Q39",
+      "options": [
+        {
+          "option_id": "D_Q64_A",
+          "label": "لمسات سوداء",
+          "visual_tags": [
+            "black_accents",
+            "monochrome_contrast"
+          ]
+        },
+        {
+          "option_id": "D_Q64_B",
+          "label": "ذهبي أو نحاسي",
+          "visual_tags": [
+            "gold_brass",
+            "warm_metallic"
+          ]
+        },
+        {
+          "option_id": "D_Q64_C",
+          "label": "أخضر زيتوني",
+          "visual_tags": [
+            "olive_green",
+            "earthy_accent"
+          ]
+        },
+        {
+          "option_id": "D_Q64_D",
+          "label": "كحلي",
+          "visual_tags": [
+            "navy_blue",
+            "deep_blue_accent"
+          ]
+        },
+        {
+          "option_id": "D_Q64_E",
+          "label": "تيراكوتا",
+          "visual_tags": [
+            "terracotta",
+            "warm_earth"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q65",
+      "stage": 5,
+      "stage_name": "الألوان والمحظورات",
+      "question_text": "ما هي الألوان الثانوية المفضلة مع الترابية؟",
+      "input_type": "multiple_choice",
+      "default_next_question_id": "G_Q39",
+      "options": [
+        {
+          "option_id": "D_Q65_A",
+          "label": "أخضر زيتوني",
+          "visual_tags": [
+            "olive_green",
+            "sage"
+          ]
+        },
+        {
+          "option_id": "D_Q65_B",
+          "label": "كريمي",
+          "visual_tags": [
+            "cream",
+            "ivory"
+          ]
+        },
+        {
+          "option_id": "D_Q65_C",
+          "label": "فحمي",
+          "visual_tags": [
+            "charcoal",
+            "dark_gray"
+          ]
+        },
+        {
+          "option_id": "D_Q65_D",
+          "label": "ذهبي أو نحاسي",
+          "visual_tags": [
+            "gold_brass",
+            "warm_metallic"
+          ]
+        },
+        {
+          "option_id": "D_Q65_E",
+          "label": "أحمر داكن",
+          "visual_tags": [
+            "deep_red",
+            "burgundy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q66",
+      "stage": 5,
+      "stage_name": "الألوان والمحظورات",
+      "question_text": "ما هي الألوان الداكنة المفضلة؟",
+      "input_type": "multiple_choice",
+      "default_next_question_id": "G_Q39",
+      "options": [
+        {
+          "option_id": "D_Q66_A",
+          "label": "أسود مطفي",
+          "visual_tags": [
+            "matte_black",
+            "black_wall"
+          ]
+        },
+        {
+          "option_id": "D_Q66_B",
+          "label": "كحلي",
+          "visual_tags": [
+            "navy_blue",
+            "deep_blue"
+          ]
+        },
+        {
+          "option_id": "D_Q66_C",
+          "label": "أخضر غامق",
+          "visual_tags": [
+            "forest_green",
+            "deep_green"
+          ]
+        },
+        {
+          "option_id": "D_Q66_D",
+          "label": "نبيتي",
+          "visual_tags": [
+            "burgundy",
+            "wine_red"
+          ]
+        },
+        {
+          "option_id": "D_Q66_E",
+          "label": "رمادي فحمي",
+          "visual_tags": [
+            "charcoal_gray",
+            "dark_gray"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q67",
+      "stage": 5,
+      "stage_name": "الألوان والمحظورات",
+      "question_text": "ما هي الألوان الجريئة التي تفضلها؟",
+      "input_type": "multiple_choice",
+      "default_next_question_id": "G_Q39",
+      "options": [
+        {
+          "option_id": "D_Q67_A",
+          "label": "أخضر زمردي",
+          "visual_tags": [
+            "emerald_green",
+            "jewel_tone"
+          ]
+        },
+        {
+          "option_id": "D_Q67_B",
+          "label": "أزرق ياقوتي",
+          "visual_tags": [
+            "sapphire_blue",
+            "royal_blue"
+          ]
+        },
+        {
+          "option_id": "D_Q67_C",
+          "label": "أصفر خردلي",
+          "visual_tags": [
+            "mustard_yellow",
+            "warm_bold"
+          ]
+        },
+        {
+          "option_id": "D_Q67_D",
+          "label": "مرجاني",
+          "visual_tags": [
+            "coral",
+            "vibrant_accent"
+          ]
+        },
+        {
+          "option_id": "D_Q67_E",
+          "label": "بنفسجي",
+          "visual_tags": [
+            "purple",
+            "rich_violet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q68",
+      "stage": 5,
+      "stage_name": "الألوان والمحظورات",
+      "question_text": "هل توجد ألوان أو خامات أو عناصر تصميمية ترفض استخدامها تماماً؟",
+      "input_type": "multiple_choice",
+      "default_next_question_id": "D_Q71",
+      "options": [
+        {
+          "option_id": "D_Q68_A",
+          "label": "تشطيبات ذهبية",
+          "visual_tags": [
+            "no_gold",
+            "avoid_metallic_gold"
+          ]
+        },
+        {
+          "option_id": "D_Q68_B",
+          "label": "ألوان داكنة جداً",
+          "visual_tags": [
+            "no_dark_colors",
+            "avoid_moody"
+          ]
+        },
+        {
+          "option_id": "D_Q68_C",
+          "label": "نقوش نباتية أو زخرفية",
+          "visual_tags": [
+            "no_floral",
+            "avoid_ornate"
+          ]
+        },
+        {
+          "option_id": "D_Q68_D",
+          "label": "خشب داكن",
+          "visual_tags": [
+            "no_dark_wood",
+            "avoid_walnut"
+          ]
+        },
+        {
+          "option_id": "D_Q68_E",
+          "label": "أسطح لامعة",
+          "visual_tags": [
+            "no_glossy",
+            "avoid_reflective"
+          ]
+        },
+        {
+          "option_id": "D_Q68_F",
+          "label": "طراز معين (كلاسيك/مودرن)",
+          "visual_tags": [
+            "no_specific_style",
+            "avoid_style"
+          ]
+        },
+        {
+          "option_id": "D_Q68_M1",
+          "label": "رخام",
+          "visual_tags": [
+            "no_marble",
+            "avoid_stone"
+          ]
+        },
+        {
+          "option_id": "D_Q68_M2",
+          "label": "خشب",
+          "visual_tags": [
+            "no_wood",
+            "avoid_timber"
+          ]
+        },
+        {
+          "option_id": "D_Q68_M3",
+          "label": "سجاد أو موكيت",
+          "visual_tags": [
+            "no_carpet",
+            "avoid_rug"
+          ]
+        },
+        {
+          "option_id": "D_Q68_M4",
+          "label": "ورق جدران",
+          "visual_tags": [
+            "no_wallpaper",
+            "avoid_paper"
+          ]
+        },
+        {
+          "option_id": "D_Q68_M5",
+          "label": "معادن",
+          "visual_tags": [
+            "no_metal",
+            "avoid_metallic"
+          ]
+        },
+        {
+          "option_id": "D_Q68_M6",
+          "label": "زجاج",
+          "visual_tags": [
+            "no_glass",
+            "avoid_transparent"
+          ]
+        },
+        {
+          "option_id": "D_Q68_M7",
+          "label": "خرسانة مكشوفة",
+          "visual_tags": [
+            "no_concrete",
+            "avoid_raw"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D_Q71",
+      "stage": 5,
+      "stage_name": "الألوان والمحظورات",
+      "question_text": "هل لديك أي ملاحظات إضافية أو عناصر إلزامية يجب تضمينها؟",
+      "input_type": "short_text",
+      "default_next_question_id": "D_Q72"
+    },
+    {
+      "id": "D_Q72",
+      "stage": 5,
+      "stage_name": "الألوان والمحظورات",
+      "question_text": "هل أنت جاهز للبدء في عملية التصميم؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "D_Q72_A",
+          "label": "نعم، جاهز للبدء",
+          "next_question_id": "END",
+          "visual_tags": [
+            "ready_to_start",
+            "confirmed"
+          ]
+        },
+        {
+          "option_id": "D_Q72_B",
+          "label": "أحتاج وقتاً للتفكير",
+          "next_question_id": "END",
+          "visual_tags": [
+            "needs_time",
+            "pending"
+          ]
+        },
+        {
+          "option_id": "D_Q72_C",
+          "label": "أريد تعديل بعض الإجابات",
+          "next_question_id": "END",
+          "visual_tags": [
+            "revision_needed",
+            "update_answers"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G_Q2",
+      "stage": 1,
+      "stage_name": "نطاق المشروع والميزانية",
+      "question_text": "هل ترغب في إعادة توزيع الفراغات الداخلية أو تعديل فتحات الأبواب والشبابيك؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "G_Q2_A",
+          "label": "نعم، إعادة توزيع شاملة لزيادة الاتساع والانسيابية",
+          "next_question_id": "G_Q3",
+          "visual_tags": [
+            "open_concept_plan",
+            "double_height_atrium",
+            "seamless_circulation"
+          ]
+        },
+        {
+          "option_id": "G_Q2_B",
+          "label": "تعديلات محدودة على بعض الغرف فقط",
+          "next_question_id": "G_Q3",
+          "visual_tags": [
+            "targeted_layout_update",
+            "functional_zoning",
+            "balanced_proportions"
+          ]
+        },
+        {
+          "option_id": "G_Q2_C",
+          "label": "لا، الالتزام بالمخطط المعماري الحالي",
+          "next_question_id": "G_Q3",
+          "visual_tags": [
+            "as_built_layout",
+            "interior_finishes_focus",
+            "cohesive_space_planning"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G_Q3",
+      "stage": 1,
+      "stage_name": "نطاق المشروع والميزانية",
+      "question_text": "ما مدى رغبتك في تغيير الأرضيات والأسقف الحالية في الفيلا المتشطبة؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "G_Q3_A",
+          "label": "تغيير الأرضيات والأسقف بالكامل لتجديد الهوية",
+          "next_question_id": "G_Q5",
+          "visual_tags": [
+            "floor_ceiling_overhaul",
+            "surface_refinishing",
+            "modern_transformation"
+          ]
+        },
+        {
+          "option_id": "G_Q3_B",
+          "label": "الإبقاء على الأرضيات والتركيز على الحوائط والفرش والإضاءة",
+          "next_question_id": "G_Q5",
+          "visual_tags": [
+            "existing_flooring_preserved",
+            "wall_treatments_accent",
+            "bespoke_furnishing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G_Q5",
+      "stage": 1,
+      "stage_name": "نطاق المشروع والميزانية",
+      "question_text": "هل تضم الفيلا أجنحة منفصلة للضيوف أو ملحقاً خارجياً مستقلاً؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "G_Q5_A",
+          "label": "نعم، أجنحة ضيوف وملحق خارجي",
+          "next_question_id": "D_Q4",
+          "visual_tags": [
+            "private_guest_wing",
+            "detached_pavilion",
+            "resort_style_villa"
+          ]
+        },
+        {
+          "option_id": "G_Q5_B",
+          "label": "لا، جميع الفراغات ضمن الكتلة الرئيسية",
+          "next_question_id": "D_Q4",
+          "visual_tags": [
+            "unified_main_residence",
+            "connected_wings",
+            "cohesive_architecture"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G_Q34",
+      "stage": 4,
+      "stage_name": "التفاصيل الهندسية والخامات",
+      "question_text": "ما الطابع المفضل للدرج الداخلي (السلم) في حال وجود أكثر من دور؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "G_Q34_A",
+          "label": "درج كابولي / طائر (Cantilever / Floating Stairs) بزجاج أو معدن",
+          "next_question_id": "G_Q37",
+          "visual_tags": [
+            "floating_cantilever_stairs",
+            "glass_balustrade_stair",
+            "sculptural_staircase"
+          ]
+        },
+        {
+          "option_id": "G_Q34_B",
+          "label": "درج رخامي أو خشبي كلاسيكي بدرابزين مزخرف أو حديد مشغول",
+          "next_question_id": "G_Q37",
+          "visual_tags": [
+            "marble_grand_staircase",
+            "wrought_iron_railing",
+            "classic_stair_design"
+          ]
+        },
+        {
+          "option_id": "G_Q34_C",
+          "label": "درج مدمج هادئ ينسجم مع الحوائط دون لفت مبالغ فيه",
+          "next_question_id": "G_Q37",
+          "visual_tags": [
+            "subtle_architectural_stair",
+            "integrated_staircase",
+            "understated_steps"
+          ]
+        },
+        {
+          "option_id": "G_Q34_D",
+          "label": "الفيلا دور واحد فقط",
+          "next_question_id": "G_Q37",
+          "visual_tags": [
+            "single_story_villa",
+            "no_staircase",
+            "level_living_flow"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G_Q37",
+      "stage": 4,
+      "stage_name": "التفاصيل الهندسية والخامات",
+      "question_text": "ما أسلوب الستائر المفضل للنوافذ الكبيرة والصالات؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "G_Q37_A",
+          "label": "ستائر ممتدة من السقف حتى الأرضية (Floor-to-Ceiling Wave) مع شيفون ناعم",
+          "next_question_id": "D_Q58",
+          "visual_tags": [
+            "floor_to_ceiling_curtains",
+            "wave_fold_drapes",
+            "sheer_linen_curtains"
+          ]
+        },
+        {
+          "option_id": "G_Q37_B",
+          "label": "ستائر رول أو شرائح خشبية/قماشية مودرن (Roller / Roman Shades)",
+          "next_question_id": "D_Q58",
+          "visual_tags": [
+            "roman_shades",
+            "modern_roller_blinds",
+            "clean_window_treatment"
+          ]
+        },
+        {
+          "option_id": "G_Q37_C",
+          "label": "ستائر كلاسيكية بطبقات وثقيلة (Valance / Heavy Drapery)",
+          "next_question_id": "D_Q58",
+          "visual_tags": [
+            "classic_layered_curtains",
+            "drapery_tiebacks",
+            "rich_window_drapes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G_Q39",
+      "stage": 5,
+      "stage_name": "الألوان والمحظورات",
+      "question_text": "اختر الألوان الثانوية أو اللمسات اللونية (Accent Colors) التي تحب رؤيتها في الوسائد أو الأعمال الفنية أو الكراسي:",
+      "input_type": "multiple_choice",
+      "default_next_question_id": "D_Q68",
+      "options": [
+        {
+          "option_id": "G_Q39_A",
+          "label": "أخضر زيتوني أو زمردي أو مريمي (Olive / Sage / Emerald)",
+          "visual_tags": [
+            "sage_olive_accents",
+            "emerald_green_decor",
+            "botanical_accent_color"
+          ]
+        },
+        {
+          "option_id": "G_Q39_B",
+          "label": "أزرق كحلي أو بتروول أو أزرق هادئ (Navy / Teal / Dusty Blue)",
+          "visual_tags": [
+            "navy_teal_accents",
+            "blue_velvet_accent",
+            "calm_blue_decor"
+          ]
+        },
+        {
+          "option_id": "G_Q39_C",
+          "label": "بني محروق، صدئ، أو تيراكوتا (Rust / Terracotta / Cognac)",
+          "visual_tags": [
+            "cognac_rust_accents",
+            "terracotta_throw_pillows",
+            "warm_spice_tones"
+          ]
+        },
+        {
+          "option_id": "G_Q39_D",
+          "label": "أفضل البقاء ضمن نفس درجات الحياد دون ألوان لافتة",
+          "visual_tags": [
+            "tonal_neutral_accents",
+            "monochrome_layering",
+            "subtle_color_harmony"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G_Q42",
+      "stage": 5,
+      "stage_name": "الألوان والمحظورات",
+      "question_text": "ما مدى أهمية سهولة الصيانة والتنظيف اليومي بالنسبة لك عند اختيار الخامات والأقمشة؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "G_Q42_A",
+          "label": "أولوية قصوى (خامات عملية ومقاومة للبقع والغبار)",
+          "next_question_id": "G_Q45",
+          "visual_tags": [
+            "low_maintenance_materials",
+            "stain_resistant_upholstery",
+            "easy_clean_surfaces"
+          ]
+        },
+        {
+          "option_id": "G_Q42_B",
+          "label": "مهمة ولكن المظهر الجمالي والطبيعي للخامة يأتي أولاً",
+          "next_question_id": "G_Q45",
+          "visual_tags": [
+            "aesthetics_first_materials",
+            "natural_patina_stone_wood",
+            "curated_finishes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G_Q45",
+      "stage": 5,
+      "stage_name": "الألوان والمحظورات",
+      "question_text": "هل تفضل وجود مدفأة (Fireplace) في الصالة أو المعيشة؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "G_Q45_A",
+          "label": "نعم، مدفأة مودرن مدمجة في الجدار أو المعيشة",
+          "next_question_id": "G_Q48",
+          "visual_tags": [
+            "modern_built_in_fireplace",
+            "linear_gas_fireplace",
+            "media_wall_fireplace"
+          ]
+        },
+        {
+          "option_id": "G_Q45_B",
+          "label": "نعم، مدفأة ذات طابع كلاسيكي أو حجري بارز",
+          "next_question_id": "G_Q48",
+          "visual_tags": [
+            "classic_stone_fireplace",
+            "mantel_hearth",
+            "statement_fireplace"
+          ]
+        },
+        {
+          "option_id": "G_Q45_C",
+          "label": "لا أحتاج إلى مدفأة",
+          "next_question_id": "G_Q48",
+          "visual_tags": [
+            "no_fireplace",
+            "clean_media_wall",
+            "warm_climate_living"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G_Q48",
+      "stage": 5,
+      "stage_name": "الألوان والمحظورات",
+      "question_text": "هل تفضل دمج شاشة التلفاز كعنصر مخفي أو متناغم مع الحائط أم كعنصر بارز في غرفة المعيشة؟",
+      "input_type": "single_choice",
+      "options": [
+        {
+          "option_id": "G_Q48_A",
+          "label": "متناغمة ومدمجة ضمن تصميم حائط أنيق (خشب / حجر / بانوهات)",
+          "next_question_id": "G_Q49",
+          "visual_tags": [
+            "integrated_tv_wall",
+            "media_wall_joinery",
+            "framed_television"
+          ]
+        },
+        {
+          "option_id": "G_Q48_B",
+          "label": "مخفية أو تبدو كلوحة فنية عند عدم الاستخدام",
+          "next_question_id": "G_Q49",
+          "visual_tags": [
+            "art_mode_tv",
+            "concealed_media_cabinet",
+            "discreet_tv_design"
+          ]
+        },
+        {
+          "option_id": "G_Q48_C",
+          "label": "لا أرغب بوجود شاشة تلفاز في الصالة الرئيسية",
+          "next_question_id": "G_Q49",
+          "visual_tags": [
+            "tv_free_living_room",
+            "conversation_focused_lounge",
+            "social_salon"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G_Q49",
+      "stage": 5,
+      "stage_name": "الألوان والمحظورات",
+      "question_text": "هل هناك فنادق، مشاريع، أو أماكن معينة أعجبك تصميمها وتود استلهام روحها؟",
+      "input_type": "short_text",
+      "default_next_question_id": "D_Q63"
+    },
+    {
+      "id": "KITCHEN_LAYOUT_ROUTER",
+      "stage": 7,
+      "stage_name": "تفاصيل المطبخ والحمامات",
+      "question_text": "",
+      "input_type": "router",
+      "routing_rules": [
+        {
+          "when": {
+            "question_id": "START",
+            "any_option_ids": [
+              "START_VILLA"
+            ]
+          },
+          "next_question_id": "G_Q34"
+        }
+      ],
+      "default_next_question_id": "A_Q25"
+    },
+    {
+      "id": "BUSINESS_SPACES",
+      "stage": 2,
+      "stage_name": "المساحات التجارية",
+      "question_text": "ما المناطق التي تحتاج إلى تصميم في المشروع التجاري؟",
+      "input_type": "multiple_choice",
+      "options": [
+        {
+          "option_id": "BUS_SPACE_1",
+          "label": "مكاتب ومساحات عمل للموظفين",
+          "visual_tags": [
+            "business_office_work"
+          ]
+        },
+        {
+          "option_id": "BUS_SPACE_2",
+          "label": "غرف اجتماعات واستقبال الزوار",
+          "visual_tags": [
+            "business_meeting_reception"
+          ]
+        },
+        {
+          "option_id": "BUS_SPACE_3",
+          "label": "معرض أو منطقة لعرض المنتجات",
+          "visual_tags": [
+            "business_retail_display"
+          ]
+        },
+        {
+          "option_id": "BUS_SPACE_4",
+          "label": "منطقة بيع أو خدمة العملاء",
+          "visual_tags": [
+            "business_customer_service"
+          ]
+        },
+        {
+          "option_id": "BUS_SPACE_5",
+          "label": "مطعم أو مقهى ومنطقة تحضير الطعام",
+          "visual_tags": [
+            "business_food_service"
+          ]
+        },
+        {
+          "option_id": "BUS_SPACE_6",
+          "label": "دورات مياه وخدمات وتخزين",
+          "visual_tags": [
+            "business_restrooms_storage"
+          ]
+        }
+      ],
+      "default_next_question_id": "A_Q10"
+    },
+    {
+      "id": "BUSINESS_FURNITURE",
+      "stage": 5,
+      "stage_name": "الأثاث والتجهيزات التجارية",
+      "question_text": "ما الأثاث أو التجهيزات الحالية التي تريد الاحتفاظ بها؟",
+      "input_type": "multiple_choice",
+      "options": [
+        {
+          "option_id": "BUS_FURN_1",
+          "label": "مكاتب ومحطات عمل للموظفين",
+          "visual_tags": [
+            "business_keep_workstations"
+          ]
+        },
+        {
+          "option_id": "BUS_FURN_2",
+          "label": "طاولات اجتماعات وكراسي",
+          "visual_tags": [
+            "business_keep_meeting_furniture"
+          ]
+        },
+        {
+          "option_id": "BUS_FURN_3",
+          "label": "مقاعد الاستقبال والانتظار",
+          "visual_tags": [
+            "business_keep_reception_furniture"
+          ]
+        },
+        {
+          "option_id": "BUS_FURN_4",
+          "label": "وحدات تخزين ورفوف",
+          "visual_tags": [
+            "business_keep_storage"
+          ]
+        },
+        {
+          "option_id": "BUS_FURN_5",
+          "label": "كاونتر خدمة أو كاشير أو وحدات عرض",
+          "visual_tags": [
+            "business_keep_counters_displays"
+          ]
+        },
+        {
+          "option_id": "BUS_FURN_6",
+          "label": "أجهزة وتقنيات موجودة نحتاج إلى الاحتفاظ بها",
+          "visual_tags": [
+            "business_keep_equipment"
+          ]
+        }
+      ],
+      "default_next_question_id": "A_PRIORITY_ROUTER"
+    },
+    {
+      "id": "BUSINESS_PRIORITIES",
+      "stage": 5,
+      "stage_name": "أولويات النشاط التجاري",
+      "question_text": "ما أهم أولويات المكان التجاري؟",
+      "input_type": "multiple_choice",
+      "options": [
+        {
+          "option_id": "BUS_PRIORITY_1",
+          "label": "راحة العملاء وسهولة استقبالهم",
+          "visual_tags": [
+            "business_priority_customer_experience"
+          ]
+        },
+        {
+          "option_id": "BUS_PRIORITY_2",
+          "label": "كفاءة حركة الموظفين وسير العمل",
+          "visual_tags": [
+            "business_priority_staff_flow"
+          ]
+        },
+        {
+          "option_id": "BUS_PRIORITY_3",
+          "label": "إبراز المنتجات أو الخدمات",
+          "visual_tags": [
+            "business_priority_product_display"
+          ]
+        },
+        {
+          "option_id": "BUS_PRIORITY_4",
+          "label": "تطبيق هوية العلامة التجارية",
+          "visual_tags": [
+            "business_priority_brand"
+          ]
+        },
+        {
+          "option_id": "BUS_PRIORITY_5",
+          "label": "الخصوصية أو فصل مناطق العمل",
+          "visual_tags": [
+            "business_priority_privacy"
+          ]
+        },
+        {
+          "option_id": "BUS_PRIORITY_6",
+          "label": "المتانة وسهولة التنظيف والصيانة",
+          "visual_tags": [
+            "business_priority_durability"
+          ]
+        }
+      ],
+      "default_next_question_id": "A_USERS_ROUTER"
+    },
+    {
+      "id": "BUSINESS_USERS",
+      "stage": 6,
+      "stage_name": "بيانات النشاط التجاري",
+      "question_text": "كم عدد الموظفين والزوار المتوقع يومياً؟ وهل توجد احتياجات تشغيلية مهمة؟",
+      "input_type": "short_text",
+      "placeholder": "اكتب العدد أو التفاصيل إن كانت معروفة",
+      "default_next_question_id": "A_Q22"
+    },
+    {
+      "id": "BUSINESS_FOOD_SERVICE",
+      "stage": 7,
+      "stage_name": "تجهيزات النشاط التجاري",
+      "question_text": "ما التجهيزات المطلوبة في منطقة إعداد الطعام؟",
+      "input_type": "multiple_choice",
+      "options": [
+        {
+          "option_id": "BUS_FOOD_1",
+          "label": "مطبخ تجاري كامل",
+          "visual_tags": [
+            "business_commercial_kitchen"
+          ]
+        },
+        {
+          "option_id": "BUS_FOOD_2",
+          "label": "منطقة تحضير أو بار تقديم",
+          "visual_tags": [
+            "business_food_prep_counter"
+          ]
+        },
+        {
+          "option_id": "BUS_FOOD_3",
+          "label": "شفاطات وتهوية وتجهيزات سلامة",
+          "visual_tags": [
+            "business_food_ventilation_safety"
+          ]
+        },
+        {
+          "option_id": "BUS_FOOD_4",
+          "label": "تخزين جاف أو ثلاجات وتجهيزات تبريد",
+          "visual_tags": [
+            "business_food_storage_cooling"
+          ]
+        }
+      ],
+      "default_next_question_id": "A_Q27"
+    },
+    {
+      "id": "A_SPACE_ROUTER",
+      "stage": 2,
+      "stage_name": "البيانات الهندسية والمساحات",
+      "question_text": "",
+      "input_type": "router",
+      "routing_rules": [
+        {
+          "when": {
+            "question_id": "START",
+            "any_option_ids": [
+              "START_OFFICE",
+              "START_RETAIL"
+            ]
+          },
+          "next_question_id": "BUSINESS_SPACES"
+        }
+      ],
+      "default_next_question_id": "A_Q9"
+    },
+    {
+      "id": "A_FURNITURE_ROUTER",
+      "stage": 5,
+      "stage_name": "الأثاث والاحتياجات الوظيفية",
+      "question_text": "",
+      "input_type": "router",
+      "routing_rules": [
+        {
+          "when": {
+            "question_id": "START",
+            "any_option_ids": [
+              "START_OFFICE",
+              "START_RETAIL"
+            ]
+          },
+          "next_question_id": "BUSINESS_FURNITURE"
+        },
+        {
+          "when": {
+            "question_id": "A_Q18",
+            "any_option_ids": [
+              "A_Q18_A"
+            ]
+          },
+          "next_question_id": "A_PRIORITY_ROUTER"
+        }
+      ],
+      "default_next_question_id": "A_Q19"
+    },
+    {
+      "id": "A_PRIORITY_ROUTER",
+      "stage": 5,
+      "stage_name": "الأولويات الوظيفية",
+      "question_text": "",
+      "input_type": "router",
+      "routing_rules": [
+        {
+          "when": {
+            "question_id": "START",
+            "any_option_ids": [
+              "START_OFFICE",
+              "START_RETAIL"
+            ]
+          },
+          "next_question_id": "BUSINESS_PRIORITIES"
+        }
+      ],
+      "default_next_question_id": "A_Q20"
+    },
+    {
+      "id": "A_USERS_ROUTER",
+      "stage": 6,
+      "stage_name": "المستخدمون واحتياجاتهم",
+      "question_text": "",
+      "input_type": "router",
+      "routing_rules": [
+        {
+          "when": {
+            "question_id": "START",
+            "any_option_ids": [
+              "START_OFFICE",
+              "START_RETAIL"
+            ]
+          },
+          "next_question_id": "BUSINESS_USERS"
+        }
+      ],
+      "default_next_question_id": "A_Q21"
+    },
+    {
+      "id": "A_POST_TECH_ROUTER",
+      "stage": 7,
+      "stage_name": "التجهيزات الخاصة بالمشروع",
+      "question_text": "",
+      "input_type": "router",
+      "routing_rules": [
+        {
+          "when": {
+            "question_id": "START",
+            "any_option_ids": [
+              "START_HOME"
+            ]
+          },
+          "next_question_id": "A_Q23"
+        },
+        {
+          "when": {
+            "question_id": "BUSINESS_SPACES",
+            "any_option_ids": [
+              "BUS_SPACE_5"
+            ]
+          },
+          "next_question_id": "BUSINESS_FOOD_SERVICE"
+        }
+      ],
+      "default_next_question_id": "A_Q27"
+    }
+  ]
+}

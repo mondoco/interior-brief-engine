@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="theme-color" content="#f4f1eb" />
+<meta name="theme-color" content="#1d241f" />
 <title>مقابلة تصميم أولية</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,11 +16,11 @@
     --success: #10b981; --text: #0f172a; --muted: #64748b;
     --border: #e2e8f0; --bg-card: #ffffff;
   }
-  html, body { height: 100%; }
+  html { min-height: 100%; }
   body {
     font-family: 'Tajawal', system-ui, sans-serif;
     background: radial-gradient(circle at 15% 20%, #1e1b4b 0%, #0f172a 45%, #020617 100%);
-    color: var(--text); min-height: 100vh;
+    color: var(--text); min-height: 100vh; min-height: 100svh;
     display: flex; align-items: center; justify-content: center;
     padding: 24px; position: relative; overflow-x: hidden;
   }
@@ -68,7 +68,7 @@
   .option.selected { border-color: var(--primary); background: #eef2ff; }
   .num { width: 28px; height: 28px; flex: 0 0 28px; border-radius: 50%; background: #f1f5f9; color: var(--muted); display: flex; align-items: center; justify-content: center; font-size: .85rem; font-weight: 700; transition: all .18s; }
   .option:hover .num, .option.selected .num { background: var(--primary); color: #fff; }
-  .check { width: 22px; height: 22px; flex: 0 0 22px; border-radius: 7px; border: 2px solid var(--border); transition: all .18s; }
+  .check { display: block; width: 22px; height: 22px; flex: 0 0 22px; border-radius: 7px; border: 2px solid var(--border); transition: all .18s; }
   .option.selected .check { background: var(--primary); border-color: var(--primary); box-shadow: inset 0 0 0 3px #fff; }
 
   .scale-wrap { margin-bottom: 20px; }
@@ -118,82 +118,179 @@
   }
 
   :root {
-    --primary: #68765f; --primary-2: #a86e53;
-    --success: #76866c; --text: #34332e; --muted: #77746c;
-    --border: #e6dfd3; --bg-card: #fffefa;
+    --primary: #b7c7a6; --primary-2: #c58b6d;
+    --success: #a4b794; --text: #f2f0e9; --muted: #b8b9b0;
+    --border: rgba(235, 238, 226, .16); --bg-card: rgba(43, 51, 45, .68);
+    --surface: rgba(255, 255, 255, .055);
+    --surface-hover: rgba(255, 255, 255, .095);
+    --selection-bg: rgba(183, 199, 166, .14);
   }
   body {
     background:
-      radial-gradient(ellipse at 10% 12%, rgba(196, 174, 139, .18), transparent 34%),
-      radial-gradient(ellipse at 92% 88%, rgba(136, 153, 124, .16), transparent 32%),
-      #f4f1eb;
+      radial-gradient(ellipse at 12% 10%, rgba(119, 139, 103, .23), transparent 36%),
+      radial-gradient(ellipse at 90% 90%, rgba(157, 105, 78, .18), transparent 34%),
+      #1d241f;
   }
   .bg-orbs {
     background-image:
-      linear-gradient(rgba(104, 118, 95, .045) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(104, 118, 95, .045) 1px, transparent 1px);
-    background-size: 48px 48px;
-    opacity: .45;
+      linear-gradient(rgba(232, 236, 222, .035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(232, 236, 222, .035) 1px, transparent 1px);
+    background-size: 56px 56px;
+    opacity: .75;
   }
-  .orb { filter: blur(96px); opacity: .22; }
-  .orb-1 { background: #d7c6a9; }
-  .orb-2 { background: #c9d1c1; }
-  .orb-3 { background: #d7b6a4; opacity: .12; }
+  .orb { filter: blur(110px); opacity: .2; }
+  .orb-1 { background: #849375; }
+  .orb-2 { background: #9c7158; }
+  .orb-3 { background: #b39a69; opacity: .09; }
   .card {
-    border: 1px solid rgba(224, 216, 202, .9);
-    box-shadow: 0 24px 64px rgba(63, 57, 46, .12), 0 2px 8px rgba(63, 57, 46, .04);
+    background: linear-gradient(145deg, rgba(255, 255, 255, .105), rgba(255, 255, 255, .045));
+    border: 1px solid rgba(240, 240, 229, .17);
+    box-shadow: 0 28px 80px rgba(0, 0, 0, .34), inset 0 1px 0 rgba(255, 255, 255, .07);
+    -webkit-backdrop-filter: blur(24px) saturate(125%);
+    backdrop-filter: blur(24px) saturate(125%);
   }
-  h1 { color: #353a32; }
+  h1 { color: #f3f0e8; }
+  h2.qtext { color: #f0eee7; }
+  .muted, .qmeta { color: var(--muted); }
   .start-icon {
     width: 76px; height: 76px; display: grid; place-items: center;
-    border: 1px solid #dfe3d8; border-radius: 23px;
-    background: #eef0e9; color: var(--primary);
+    border: 1px solid rgba(225, 233, 214, .18); border-radius: 23px;
+    background: rgba(183, 199, 166, .09); color: var(--primary);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08);
   }
   .start-icon svg { display: block; width: 44px; height: 44px; }
-  .start-stats > div { background: #f8f6f0; }
+  .start-stats > div {
+    background: rgba(255, 255, 255, .055);
+    border-color: rgba(240, 240, 229, .12);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+  }
+  .start-stats strong { color: var(--primary); }
+  .start-stats span { color: var(--muted); }
   .badge {
-    background: #edf0e8; color: #58674f;
+    background: rgba(183, 199, 166, .13); color: #d4dfc8;
+    border: 1px solid rgba(183, 199, 166, .16);
   }
-  .progress-track { background: #e9e4da; }
-  .progress-fill {
-    background: linear-gradient(90deg, #78866e, #a86e53);
-  }
+  .stage-name { color: #e9e8df; }
+  .progress-track { background: rgba(255, 255, 255, .1); }
+  .progress-fill { background: linear-gradient(90deg, #9fb38e, #bf8263); }
   .option {
-    border-width: 1.5px;
-    background: #fffefa;
+    border-width: 1px;
+    border-color: rgba(235, 238, 226, .15);
+    background: rgba(255, 255, 255, .045);
+    color: var(--text);
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
   }
   .option:hover {
-    border-color: #839078; background: #f4f5f0; transform: translateX(-2px);
+    border-color: rgba(183, 199, 166, .55);
+    background: var(--surface-hover);
+    transform: translateX(-2px);
   }
-  .option.selected { border-color: var(--primary); background: #eef1e9; }
-  .num { background: #f1eee7; }
-  .option:hover .num, .option.selected .num { background: var(--primary); }
-  .check { border-color: #d9d4c9; }
-  .option.selected .check { background: var(--primary); border-color: var(--primary); }
+  .option.selected {
+    border-color: rgba(183, 199, 166, .8);
+    background: var(--selection-bg);
+  }
+  .num {
+    background: rgba(255, 255, 255, .09);
+    color: #d3d4ca;
+  }
+  .option:hover .num, .option.selected .num {
+    background: var(--primary); color: #20271f;
+  }
+  .check { border-color: rgba(235, 238, 226, .3); }
+  .option.selected .check {
+    background: var(--primary); border-color: var(--primary);
+    box-shadow: inset 0 0 0 3px #344034;
+  }
+  .scale-btn {
+    border-color: rgba(235, 238, 226, .16);
+    background: var(--surface); color: #e2e1d8;
+  }
   .scale-btn:hover { border-color: var(--primary); color: var(--primary); }
-  .text-input { background: #fffefa; border-color: var(--border); }
+  .text-input {
+    background: rgba(255, 255, 255, .055);
+    border-color: rgba(235, 238, 226, .16); color: var(--text);
+  }
+  .text-input::placeholder { color: #aaa99f; }
   .text-input:focus { border-color: var(--primary); }
   .btn-primary {
-    background: linear-gradient(135deg, #68765f, #77856d);
+    background: linear-gradient(135deg, #b7c7a6, #aabb98);
+    color: #20271f;
   }
   .btn-primary:hover:not(:disabled) {
-    box-shadow: 0 10px 24px rgba(104, 118, 95, .24);
+    box-shadow: 0 10px 26px rgba(157, 180, 138, .2);
   }
-  .btn-ghost { background: #f2efe8; color: #4a4942; }
-  .btn-ghost:hover:not(:disabled) { background: #e9e5dc; }
+  .btn-ghost {
+    background: rgba(255, 255, 255, .07);
+    border: 1px solid rgba(235, 238, 226, .14);
+    color: #e5e3da;
+  }
+  .btn-ghost:hover:not(:disabled) { background: rgba(255, 255, 255, .12); }
   .success-icon {
-    background: linear-gradient(135deg, #74846a, #91a083);
-    box-shadow: 0 8px 22px rgba(104, 118, 95, .22);
+    background: linear-gradient(135deg, #839777, #a0b290);
+    box-shadow: 0 8px 24px rgba(131, 151, 119, .2);
   }
-  .brief-item { background: #f8f6f0; }
   .brief-stage { border-right-color: var(--primary); }
-  .stage-title { color: #5e6d55; }
-  .tag { background: #eef1e9; color: #58674f; border-color: #dce2d4; }
-  .toast {
-    background: #393832;
-    box-shadow: 0 10px 28px rgba(52, 48, 40, .2);
+  .stage-title { color: #c4d2b5; }
+  .brief-item {
+    background: rgba(255, 255, 255, .055);
+    border: 1px solid rgba(235, 238, 226, .08);
   }
-  .spinner { border-color: #e9e4da; border-top-color: var(--primary); }
+  .brief-q { color: #b8b9b0; }
+  .brief-a { color: #f0eee7; }
+  .tag {
+    background: rgba(183, 199, 166, .1); color: #d5e0c9;
+    border-color: rgba(183, 199, 166, .19);
+  }
+  .toast {
+    background: rgba(25, 30, 26, .9);
+    border: 1px solid rgba(255, 255, 255, .12);
+    -webkit-backdrop-filter: blur(16px);
+    backdrop-filter: blur(16px);
+  }
+  .spinner { border-color: rgba(235, 238, 226, .14); border-top-color: var(--primary); }
+  .visual-options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+    gap: 14px;
+  }
+  .option.visual-option {
+    display: flex; flex-direction: column; align-items: stretch;
+    gap: 0; padding: 0; overflow: hidden; min-width: 0;
+    text-align: right;
+  }
+  .visual-option-media {
+    display: block; position: relative; width: 100%; aspect-ratio: 16 / 10;
+    overflow: hidden;
+    background:
+      linear-gradient(145deg, rgba(255, 255, 255, .055), rgba(255, 255, 255, .015)),
+      rgba(20, 25, 22, .32);
+    border-bottom: 1px solid rgba(235, 238, 226, .1);
+  }
+  .visual-option-media img {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    object-fit: cover;
+  }
+  .option-content {
+    display: flex; align-items: center; gap: 14px;
+    width: 100%; min-width: 0;
+  }
+  .visual-option-content {
+    display: flex; align-items: center; gap: 11px;
+    min-height: 64px; padding: 12px 14px;
+  }
+  .visual-option-content > span:last-child {
+    flex: 1; min-width: 0; overflow-wrap: anywhere;
+  }
+  .option:focus-visible, .scale-btn:focus-visible, .btn:focus-visible {
+    outline: 2px solid var(--primary); outline-offset: 3px;
+  }
+  @media (max-width: 640px) {
+    .visual-options { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .option.visual-option { font-size: .95rem; }
+    .visual-option-content { min-height: 60px; padding: 10px; gap: 8px; }
+  }
 </style>
 </head>
 <body>
@@ -214,6 +311,12 @@ const state = {
 };
 
 const STAGE_ICONS = { 1:'📐', 2:'🏠', 3:'🎨', 4:'🧱', 5:'🚫', 6:'📦', 7:'💡', 8:'✅' };
+const VISUAL_SAMPLE_QUESTION_IDS = new Set([
+  'A_Q11', 'A_Q12', 'A_Q15', 'A_Q16', 'A_Q17', 'A_Q24',
+  'D_Q25', 'D_Q43', 'D_Q44', 'D_Q45', 'D_Q46',
+  'D_Q48', 'D_Q49', 'D_Q50', 'D_Q63', 'D_Q64', 'D_Q65', 'D_Q66', 'D_Q67',
+  'G_Q39'
+]);
 
 /* Custom scale labels (for the 1–5 questions) */
 const SCALE_LABELS = {
@@ -414,11 +517,15 @@ function render() {
 
 function renderSingle(q, area) {
   const prev = state.answers[q.id];
+  const visualSamples = VISUAL_SAMPLE_QUESTION_IDS.has(q.id);
   area.innerHTML = `
-    <div class="options">
+    <div class="options ${visualSamples ? 'visual-options' : ''}">
       ${q.options.map((o, i) => `
-        <button class="option ${prev && prev.optionIds[0] === o.option_id ? 'selected' : ''}" data-id="${o.option_id}">
-          <span class="num">${i + 1}</span><span>${o.label}</span>
+        <button class="option ${visualSamples ? 'visual-option' : ''} ${prev && prev.optionIds[0] === o.option_id ? 'selected' : ''}" data-id="${o.option_id}">
+          ${visualSamples ? `<span class="visual-option-media" aria-hidden="true">${o.image_url ? `<img src="${o.image_url}" alt="" loading="lazy">` : ''}</span>` : ''}
+          <span class="option-content ${visualSamples ? 'visual-option-content' : ''}">
+            <span class="num">${i + 1}</span><span>${o.label}</span>
+          </span>
         </button>`).join('')}
     </div>`;
 
@@ -446,12 +553,16 @@ function renderMulti(q, area) {
 
   const prev = state.answers[q.id];
   const selected = new Set(prev ? prev.optionIds : []);
+  const visualSamples = VISUAL_SAMPLE_QUESTION_IDS.has(q.id);
 
   area.innerHTML = `
-    <div class="options">
+    <div class="options ${visualSamples ? 'visual-options' : ''}">
       ${q.options.map(o => `
-        <button class="option ${selected.has(o.option_id) ? 'selected' : ''}" data-id="${o.option_id}">
-          <span class="check"></span><span>${o.label}</span>
+        <button class="option ${visualSamples ? 'visual-option' : ''} ${selected.has(o.option_id) ? 'selected' : ''}" data-id="${o.option_id}">
+          ${visualSamples ? `<span class="visual-option-media" aria-hidden="true">${o.image_url ? `<img src="${o.image_url}" alt="" loading="lazy">` : ''}</span>` : ''}
+          <span class="option-content ${visualSamples ? 'visual-option-content' : ''}">
+            <span class="check"></span><span>${o.label}</span>
+          </span>
         </button>`).join('')}
     </div>
     <button class="btn btn-primary" id="continueBtn" ${selected.size ? '' : 'disabled'}>متابعة ←</button>`;
@@ -488,7 +599,7 @@ function renderScale(q, area) {
     <div class="scale-wrap">
       <div class="scale-labels"><span>${labels.low}</span><span>${labels.high}</span></div>
       <div class="scale-btns">
-        ${[1,2,3,4,5].map(n => `<button class="scale-btn" data-val="${n}" ${prevVal === n ? 'style="border-color:var(--primary);background:#eef2ff;color:var(--primary)"' : ''}>${n}</button>`).join('')}
+        ${[1,2,3,4,5].map(n => `<button class="scale-btn" data-val="${n}" ${prevVal === n ? 'style="border-color:var(--primary);background:var(--selection-bg);color:var(--primary)"' : ''}>${n}</button>`).join('')}
       </div>
     </div>`;
 
@@ -498,7 +609,7 @@ function renderScale(q, area) {
       btn.dataset.busy = '1';
       area.querySelectorAll('.scale-btn').forEach(b => { b.style.borderColor = ''; b.style.background = ''; b.style.color = ''; });
       btn.style.borderColor = 'var(--primary)';
-      btn.style.background = '#eef2ff';
+      btn.style.background = 'var(--selection-bg)';
       btn.style.color = 'var(--primary)';
       const val = btn.dataset.val;
       setTimeout(() => {

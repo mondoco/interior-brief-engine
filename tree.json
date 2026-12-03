@@ -10,7 +10,18 @@
     "termination_node": "END",
     "possible_routes": "6617515843584",
     "combinatorial_routes": "21294801029561532350976000",
-    "verified": true
+    "verified": true,
+    "start_question_id": "START",
+    "stage_icons": {
+      "1": "📐",
+      "2": "🏠",
+      "3": "🎨",
+      "4": "🧱",
+      "5": "🚫",
+      "6": "📦",
+      "7": "💡",
+      "8": "✅"
+    }
   },
   "questions": [
     {
@@ -410,7 +421,9 @@
           "next_question_id": "A_Q12",
           "visual_tags": [
             "style_modern_minimalist"
-          ]
+          ],
+          "image_url": "images/A_Q11_A.jpg",
+          "image_search": "modern minimalist living room, clean lines, neutral colors, simple furniture"
         },
         {
           "option_id": "A_Q11_B",
@@ -418,7 +431,9 @@
           "next_question_id": "A_Q12",
           "visual_tags": [
             "style_neoclassic"
-          ]
+          ],
+          "image_url": "images/A_Q11_B.jpg",
+          "image_search": "neoclassical living room interior, elegant wall paneling, subtle classic details"
         },
         {
           "option_id": "A_Q11_C",
@@ -426,7 +441,9 @@
           "next_question_id": "A_Q12",
           "visual_tags": [
             "style_contemporary_luxury"
-          ]
+          ],
+          "image_url": "images/A_Q11_C.jpg",
+          "image_search": "contemporary luxury interior design, premium materials, elegant lighting, modern living room"
         },
         {
           "option_id": "A_Q11_D",
@@ -434,7 +451,9 @@
           "next_question_id": "A_Q12",
           "visual_tags": [
             "style_boho_japandi"
-          ]
+          ],
+          "image_url": "images/A_Q11_D.jpg",
+          "image_search": "warm Japandi bohemian living room, natural wood, linen textures, indoor plants"
         },
         {
           "option_id": "A_Q11_E",
@@ -442,7 +461,9 @@
           "next_question_id": "A_Q12",
           "visual_tags": [
             "style_industrial"
-          ]
+          ],
+          "image_url": "images/A_Q11_E.jpg",
+          "image_search": "industrial interior design, exposed concrete or brick, black metal, functional furniture"
         },
         {
           "option_id": "A_Q11_F",
@@ -450,7 +471,9 @@
           "next_question_id": "A_Q12",
           "visual_tags": [
             "style_classic"
-          ]
+          ],
+          "image_url": "images/A_Q11_F.jpg",
+          "image_search": "traditional classic living room interior, ornate details, decorative moldings, classic furniture"
         }
       ]
     },
@@ -467,7 +490,9 @@
           "next_question_id": "A_Q13",
           "visual_tags": [
             "palette_warm_neutrals"
-          ]
+          ],
+          "image_url": "images/A_Q12_A.jpg",
+          "image_search": "light neutral interior color palette, white beige ivory greige, material samples"
         },
         {
           "option_id": "A_Q12_B",
@@ -475,7 +500,9 @@
           "next_question_id": "A_Q13",
           "visual_tags": [
             "palette_earthy_tones"
-          ]
+          ],
+          "image_url": "images/A_Q12_B.jpg",
+          "image_search": "warm earthy interior color palette, brown camel terracotta olive green"
         },
         {
           "option_id": "A_Q12_C",
@@ -483,7 +510,9 @@
           "next_question_id": "A_Q13",
           "visual_tags": [
             "palette_dark_moody"
-          ]
+          ],
+          "image_url": "images/A_Q12_C.jpg",
+          "image_search": "dark bold interior color palette, black charcoal navy emerald green"
         },
         {
           "option_id": "A_Q12_D",
@@ -491,7 +520,9 @@
           "next_question_id": "A_Q13",
           "visual_tags": [
             "palette_monochrome_metallic"
-          ]
+          ],
+          "image_url": "images/A_Q12_D.jpg",
+          "image_search": "black and white interior palette, gold or matte black metallic accents, material samples"
         }
       ]
     },
@@ -594,7 +625,9 @@
           "next_question_id": "A_Q16",
           "visual_tags": [
             "floor_large_porcelain"
-          ]
+          ],
+          "image_url": "images/A_Q15_A.jpg",
+          "image_search": "large format porcelain floor tiles, marble or stone look, modern interior"
         },
         {
           "option_id": "A_Q15_B",
@@ -602,7 +635,9 @@
           "next_question_id": "A_Q16",
           "visual_tags": [
             "floor_natural_marble"
-          ]
+          ],
+          "image_url": "images/A_Q15_B.jpg",
+          "image_search": "natural marble flooring, visible elegant stone veins, luxury interior"
         },
         {
           "option_id": "A_Q15_C",
@@ -610,7 +645,9 @@
           "next_question_id": "A_Q16",
           "visual_tags": [
             "floor_wood_hdf"
-          ]
+          ],
+          "image_url": "images/A_Q15_C.jpg",
+          "image_search": "wood flooring parquet interior, natural oak floor, warm wood grain"
         },
         {
           "option_id": "A_Q15_D",
@@ -634,35 +671,45 @@
           "label": "دهانات سادة بألوان هادئة",
           "visual_tags": [
             "wall_plain_paint"
-          ]
+          ],
+          "image_url": "images/A_Q16_A.jpg",
+          "image_search": "smooth painted interior wall, calm neutral wall color, simple modern finish"
         },
         {
           "option_id": "A_Q16_B",
           "label": "تجاليد خشبية (Wood Slats / Panelling)",
           "visual_tags": [
             "wall_wood_cladding"
-          ]
+          ],
+          "image_url": "images/A_Q16_B.jpg",
+          "image_search": "interior wood slat wall paneling, vertical timber battens, modern living room"
         },
         {
           "option_id": "A_Q16_C",
           "label": "بانوهات وبروزات كلاسيكية (Wainscoting)",
           "visual_tags": [
             "wall_wainscoting"
-          ]
+          ],
+          "image_url": "images/A_Q16_C.jpg",
+          "image_search": "classic wainscoting wall panel molding, painted elegant interior wall"
         },
         {
           "option_id": "A_Q16_D",
           "label": "بديل رخام أو حجر ديكوري",
           "visual_tags": [
             "wall_marble_stone_accent"
-          ]
+          ],
+          "image_url": "images/A_Q16_D.jpg",
+          "image_search": "marble effect wall panels, decorative stone wall cladding, interior feature wall"
         },
         {
           "option_id": "A_Q16_E",
           "label": "ورق حائط (Wallpaper)",
           "visual_tags": [
             "wall_wallpaper"
-          ]
+          ],
+          "image_url": "images/A_Q16_E.jpg",
+          "image_search": "decorative wallpaper accent wall, patterned wallpaper interior design"
         }
       ],
       "default_next_question_id": "A_Q17"
@@ -680,7 +727,9 @@
           "next_question_id": "A_Q18",
           "visual_tags": [
             "ceiling_flat_shadow_gap"
-          ]
+          ],
+          "image_url": "images/A_Q17_A.jpg",
+          "image_search": "flat ceiling shadow gap detail, concealed cove lighting, recessed spotlights"
         },
         {
           "option_id": "A_Q17_B",
@@ -688,7 +737,9 @@
           "next_question_id": "A_Q18",
           "visual_tags": [
             "ceiling_multilevel_gypsum"
-          ]
+          ],
+          "image_url": "images/A_Q17_B.jpg",
+          "image_search": "multi level gypsum board ceiling, chandelier, decorative ceiling lighting"
         },
         {
           "option_id": "A_Q17_C",
@@ -696,7 +747,9 @@
           "next_question_id": "A_Q18",
           "visual_tags": [
             "ceiling_magnetic_track"
-          ]
+          ],
+          "image_url": "images/A_Q17_C.jpg",
+          "image_search": "modern magnetic track lighting on ceiling, minimalist interior lighting"
         },
         {
           "option_id": "A_Q17_D",
@@ -952,7 +1005,9 @@
           "next_question_id": "KITCHEN_LAYOUT_ROUTER",
           "visual_tags": [
             "kitchen_open_american"
-          ]
+          ],
+          "image_url": "images/A_Q24_A.jpg",
+          "image_search": "open plan kitchen connected to living room, breakfast bar, modern apartment"
         },
         {
           "option_id": "A_Q24_B",
@@ -960,7 +1015,9 @@
           "next_question_id": "KITCHEN_LAYOUT_ROUTER",
           "visual_tags": [
             "kitchen_closed"
-          ]
+          ],
+          "image_url": "images/A_Q24_B.jpg",
+          "image_search": "separate enclosed kitchen with doorway, closed kitchen interior design"
         },
         {
           "option_id": "A_Q24_C",
@@ -968,7 +1025,9 @@
           "next_question_id": "KITCHEN_LAYOUT_ROUTER",
           "visual_tags": [
             "kitchen_island"
-          ]
+          ],
+          "image_url": "images/A_Q24_C.jpg",
+          "image_search": "modern kitchen with central island, kitchen island interior design"
         },
         {
           "option_id": "A_Q24_D",
@@ -1752,7 +1811,9 @@
             "modern_style",
             "clean_lines",
             "contemporary"
-          ]
+          ],
+          "image_url": "images/D_Q25_A.jpg",
+          "image_search": "modern interior design, clean architectural lines, contemporary living room"
         },
         {
           "option_id": "D_Q25_B",
@@ -1762,7 +1823,9 @@
             "neo_classic",
             "elegant_details",
             "symmetry"
-          ]
+          ],
+          "image_url": "images/D_Q25_B.jpg",
+          "image_search": "neoclassical interior design, simplified classic elegance, wall molding"
         },
         {
           "option_id": "D_Q25_C",
@@ -1772,7 +1835,9 @@
             "minimalist",
             "less_is_more",
             "clean_spaces"
-          ]
+          ],
+          "image_url": "images/D_Q25_C.jpg",
+          "image_search": "minimalist interior, uncluttered space, simple furniture, restrained palette"
         },
         {
           "option_id": "D_Q25_D",
@@ -1782,7 +1847,9 @@
             "eclectic",
             "mixed_styles",
             "curated_look"
-          ]
+          ],
+          "image_url": "images/D_Q25_D.jpg",
+          "image_search": "eclectic interior design, mix of furniture styles, cohesive living room"
         }
       ]
     },
@@ -1906,7 +1973,11 @@
       "stage_name": "الهوية البصرية والطراز",
       "question_text": "أين تضع نفسك بين الفخامة والبساطة؟",
       "input_type": "scale_1_to_5",
-      "default_next_question_id": "D_Q31"
+      "default_next_question_id": "D_Q31",
+      "scale_labels": {
+        "low": "?????",
+        "high": "?????"
+      }
     },
     {
       "id": "D_Q31",
@@ -1914,7 +1985,11 @@
       "stage_name": "الهوية البصرية والطراز",
       "question_text": "هل تفضل الأجواء الدافئة أم الباردة؟",
       "input_type": "scale_1_to_5",
-      "default_next_question_id": "D_Q32"
+      "default_next_question_id": "D_Q32",
+      "scale_labels": {
+        "low": "????",
+        "high": "????"
+      }
     },
     {
       "id": "D_Q32",
@@ -2070,7 +2145,9 @@
             "marble_floor",
             "luxury_flooring",
             "polished_stone"
-          ]
+          ],
+          "image_url": "images/D_Q43_A.jpg",
+          "image_search": "luxury natural marble flooring, elegant marble veins, upscale interior"
         },
         {
           "option_id": "D_Q43_B",
@@ -2079,7 +2156,9 @@
           "visual_tags": [
             "porcelain_floor",
             "practical_flooring"
-          ]
+          ],
+          "image_url": "images/D_Q43_B.jpg",
+          "image_search": "porcelain or ceramic floor tiles, modern interior flooring"
         },
         {
           "option_id": "D_Q43_C",
@@ -2089,7 +2168,9 @@
             "wood_floor",
             "parquet",
             "warm_flooring"
-          ]
+          ],
+          "image_url": "images/D_Q43_C.jpg",
+          "image_search": "parquet wood flooring, warm wood floor interior"
         }
       ]
     },
@@ -2108,7 +2189,9 @@
             "italian_marble",
             "calacatta",
             "statuary"
-          ]
+          ],
+          "image_url": "images/D_Q44_A.jpg",
+          "image_search": "Italian luxury marble slab, natural dramatic veining, close up"
         },
         {
           "option_id": "D_Q44_B",
@@ -2117,7 +2200,9 @@
           "visual_tags": [
             "local_marble",
             "marble_alternative"
-          ]
+          ],
+          "image_url": "images/D_Q44_B.jpg",
+          "image_search": "local marble and marble-look alternative, stone surface comparison, interior materials"
         }
       ]
     },
@@ -2135,7 +2220,9 @@
           "visual_tags": [
             "large_format_tile",
             "seamless_look"
-          ]
+          ],
+          "image_url": "images/D_Q45_A.jpg",
+          "image_search": "large format porcelain slabs 120x240 cm, minimal grout lines, tiled floor"
         },
         {
           "option_id": "D_Q45_B",
@@ -2144,7 +2231,9 @@
           "visual_tags": [
             "standard_tile",
             "classic_size"
-          ]
+          ],
+          "image_url": "images/D_Q45_B.jpg",
+          "image_search": "standard size floor tiles 60x60 80x80 cm, visible grout lines, interior"
         }
       ]
     },
@@ -2162,7 +2251,9 @@
           "visual_tags": [
             "solid_wood",
             "natural_parquet"
-          ]
+          ],
+          "image_url": "images/D_Q46_A.jpg",
+          "image_search": "solid hardwood parquet flooring, natural wood grain close up"
         },
         {
           "option_id": "D_Q46_B",
@@ -2171,7 +2262,9 @@
           "visual_tags": [
             "engineered_wood",
             "laminate"
-          ]
+          ],
+          "image_url": "images/D_Q46_B.jpg",
+          "image_search": "engineered wood HDF laminate flooring, consistent surface, plank edges"
         }
       ]
     },
@@ -2225,7 +2318,9 @@
           "visual_tags": [
             "gypsum_flat",
             "smooth_ceiling"
-          ]
+          ],
+          "image_url": "images/D_Q48_A.jpg",
+          "image_search": "simple flat gypsum board ceiling, clean modern interior"
         },
         {
           "option_id": "D_Q48_B",
@@ -2233,7 +2328,9 @@
           "visual_tags": [
             "gypsum_recessed",
             "layered_ceiling"
-          ]
+          ],
+          "image_url": "images/D_Q48_B.jpg",
+          "image_search": "recessed gypsum ceiling design, dropped ceiling detail, layered ceiling"
         },
         {
           "option_id": "D_Q48_C",
@@ -2241,7 +2338,9 @@
           "visual_tags": [
             "cove_lighting",
             "hidden_light"
-          ]
+          ],
+          "image_url": "images/D_Q48_C.jpg",
+          "image_search": "concealed cove lighting in ceiling recess, indirect ambient light"
         },
         {
           "option_id": "D_Q48_D",
@@ -2249,7 +2348,9 @@
           "visual_tags": [
             "crown_molding",
             "cornice"
-          ]
+          ],
+          "image_url": "images/D_Q48_D.jpg",
+          "image_search": "decorative ceiling cornice molding, wall and ceiling junction detail"
         },
         {
           "option_id": "D_Q48_E",
@@ -2257,7 +2358,9 @@
           "visual_tags": [
             "wood_ceiling",
             "timber_ceiling"
-          ]
+          ],
+          "image_url": "images/D_Q48_E.jpg",
+          "image_search": "wood slat ceiling interior, timber ceiling panels, warm modern room"
         },
         {
           "option_id": "D_Q48_F",
@@ -2265,7 +2368,9 @@
           "visual_tags": [
             "exposed_concrete",
             "raw_ceiling"
-          ]
+          ],
+          "image_url": "images/D_Q48_F.jpg",
+          "image_search": "exposed concrete ceiling interior, polished architectural concrete"
         }
       ]
     },
@@ -2283,7 +2388,9 @@
           "visual_tags": [
             "paint",
             "decorative_paint"
-          ]
+          ],
+          "image_url": "images/D_Q49_A.jpg",
+          "image_search": "painted interior wall finish, decorative paint, smooth neutral wall"
         },
         {
           "option_id": "D_Q49_B",
@@ -2291,7 +2398,9 @@
           "visual_tags": [
             "wallpaper",
             "patterned_wall"
-          ]
+          ],
+          "image_url": "images/D_Q49_B.jpg",
+          "image_search": "interior wallpaper feature wall, decorative wallcovering"
         },
         {
           "option_id": "D_Q49_C",
@@ -2299,7 +2408,9 @@
           "visual_tags": [
             "wood_paneling",
             "wall_wood"
-          ]
+          ],
+          "image_url": "images/D_Q49_C.jpg",
+          "image_search": "wood wall paneling interior, large timber panels, feature wall"
         },
         {
           "option_id": "D_Q49_D",
@@ -2307,7 +2418,9 @@
           "visual_tags": [
             "marble_alternative",
             "stone_wall"
-          ]
+          ],
+          "image_url": "images/D_Q49_D.jpg",
+          "image_search": "marble-look wall panels, faux marble interior wall cladding"
         },
         {
           "option_id": "D_Q49_E",
@@ -2315,7 +2428,9 @@
           "visual_tags": [
             "natural_stone",
             "stone_cladding"
-          ]
+          ],
+          "image_url": "images/D_Q49_E.jpg",
+          "image_search": "natural stone cladding interior wall, textured stone feature wall"
         },
         {
           "option_id": "D_Q49_F",
@@ -2323,7 +2438,9 @@
           "visual_tags": [
             "3d_panels",
             "textured_wall"
-          ]
+          ],
+          "image_url": "images/D_Q49_F.jpg",
+          "image_search": "3D wall panels interior, dimensional textured feature wall, side lighting"
         }
       ]
     },
@@ -2341,7 +2458,9 @@
           "visual_tags": [
             "recessed_spots",
             "downlights"
-          ]
+          ],
+          "image_url": "images/D_Q50_A.jpg",
+          "image_search": "recessed ceiling spotlights, downlight layout in modern interior"
         },
         {
           "option_id": "D_Q50_B",
@@ -2349,7 +2468,9 @@
           "visual_tags": [
             "track_lighting",
             "spotlights"
-          ]
+          ],
+          "image_url": "images/D_Q50_B.jpg",
+          "image_search": "ceiling track lighting system, modern adjustable spotlights"
         },
         {
           "option_id": "D_Q50_C",
@@ -2357,7 +2478,9 @@
           "visual_tags": [
             "pendant_lights",
             "hanging_light"
-          ]
+          ],
+          "image_url": "images/D_Q50_C.jpg",
+          "image_search": "single pendant light over dining table or kitchen island"
         },
         {
           "option_id": "D_Q50_D",
@@ -2365,7 +2488,9 @@
           "visual_tags": [
             "chandelier",
             "statement_light"
-          ]
+          ],
+          "image_url": "images/D_Q50_D.jpg",
+          "image_search": "decorative chandelier in elegant living room, ceiling light fixture"
         },
         {
           "option_id": "D_Q50_E",
@@ -2373,7 +2498,9 @@
           "visual_tags": [
             "wall_sconces",
             "wall_light"
-          ]
+          ],
+          "image_url": "images/D_Q50_E.jpg",
+          "image_search": "illuminated wall sconce, modern interior wall lighting"
         },
         {
           "option_id": "D_Q50_F",
@@ -2381,7 +2508,9 @@
           "visual_tags": [
             "led_strips",
             "linear_light"
-          ]
+          ],
+          "image_url": "images/D_Q50_F.jpg",
+          "image_search": "concealed LED strip lighting, architectural ceiling cove detail"
         },
         {
           "option_id": "D_Q50_G",
@@ -2389,7 +2518,9 @@
           "visual_tags": [
             "floor_lamps",
             "standing_light"
-          ]
+          ],
+          "image_url": "images/D_Q50_G.jpg",
+          "image_search": "floor lamp beside armchair or sofa, cozy living room lighting"
         }
       ]
     },
@@ -2643,7 +2774,9 @@
             "neutral_palette",
             "white_beige",
             "light_gray"
-          ]
+          ],
+          "image_url": "images/D_Q63_A.jpg",
+          "image_search": "neutral interior color palette, white beige light gray swatches"
         },
         {
           "option_id": "D_Q63_B",
@@ -2653,7 +2786,9 @@
             "earthy_tones",
             "warm_browns",
             "terracotta"
-          ]
+          ],
+          "image_url": "images/D_Q63_B.jpg",
+          "image_search": "warm earthy color palette for interiors, brown terracotta cream"
         },
         {
           "option_id": "D_Q63_C",
@@ -2663,7 +2798,9 @@
             "dark_palette",
             "black_navy",
             "moody_colors"
-          ]
+          ],
+          "image_url": "images/D_Q63_C.jpg",
+          "image_search": "dark interior color palette, black navy deep green swatches"
         },
         {
           "option_id": "D_Q63_D",
@@ -2672,7 +2809,9 @@
           "visual_tags": [
             "bold_colors",
             "vibrant_palette"
-          ]
+          ],
+          "image_url": "images/D_Q63_D.jpg",
+          "image_search": "bold colorful interior palette, coordinated vibrant color swatches"
         }
       ]
     },
@@ -2690,7 +2829,9 @@
           "visual_tags": [
             "black_accents",
             "monochrome_contrast"
-          ]
+          ],
+          "image_url": "images/D_Q64_A.jpg",
+          "image_search": "neutral interior with black accents, black decor accessories"
         },
         {
           "option_id": "D_Q64_B",
@@ -2698,7 +2839,9 @@
           "visual_tags": [
             "gold_brass",
             "warm_metallic"
-          ]
+          ],
+          "image_url": "images/D_Q64_B.jpg",
+          "image_search": "neutral interior with brass or gold accents, metallic decor details"
         },
         {
           "option_id": "D_Q64_C",
@@ -2706,7 +2849,9 @@
           "visual_tags": [
             "olive_green",
             "earthy_accent"
-          ]
+          ],
+          "image_url": "images/D_Q64_C.jpg",
+          "image_search": "neutral living room with olive green accents, olive cushions decor"
         },
         {
           "option_id": "D_Q64_D",
@@ -2714,7 +2859,9 @@
           "visual_tags": [
             "navy_blue",
             "deep_blue_accent"
-          ]
+          ],
+          "image_url": "images/D_Q64_D.jpg",
+          "image_search": "neutral interior with navy blue accents, navy cushion or chair"
         },
         {
           "option_id": "D_Q64_E",
@@ -2722,7 +2869,9 @@
           "visual_tags": [
             "terracotta",
             "warm_earth"
-          ]
+          ],
+          "image_url": "images/D_Q64_E.jpg",
+          "image_search": "neutral interior with terracotta accents, rust colored decor"
         }
       ]
     },
@@ -2740,7 +2889,9 @@
           "visual_tags": [
             "olive_green",
             "sage"
-          ]
+          ],
+          "image_url": "images/D_Q65_A.jpg",
+          "image_search": "earthy interior with olive green accents, olive upholstery"
         },
         {
           "option_id": "D_Q65_B",
@@ -2748,7 +2899,9 @@
           "visual_tags": [
             "cream",
             "ivory"
-          ]
+          ],
+          "image_url": "images/D_Q65_B.jpg",
+          "image_search": "earthy interior palette with cream accents, warm neutral decor"
         },
         {
           "option_id": "D_Q65_C",
@@ -2756,7 +2909,9 @@
           "visual_tags": [
             "charcoal",
             "dark_gray"
-          ]
+          ],
+          "image_url": "images/D_Q65_C.jpg",
+          "image_search": "earthy interior with charcoal accents, dark gray decor details"
         },
         {
           "option_id": "D_Q65_D",
@@ -2764,7 +2919,9 @@
           "visual_tags": [
             "gold_brass",
             "warm_metallic"
-          ]
+          ],
+          "image_url": "images/D_Q65_D.jpg",
+          "image_search": "earthy interior with brass or gold accents, warm metallic details"
         },
         {
           "option_id": "D_Q65_E",
@@ -2772,7 +2929,9 @@
           "visual_tags": [
             "deep_red",
             "burgundy"
-          ]
+          ],
+          "image_url": "images/D_Q65_E.jpg",
+          "image_search": "earthy interior with deep red accents, burgundy decor details"
         }
       ]
     },
@@ -2790,7 +2949,9 @@
           "visual_tags": [
             "matte_black",
             "black_wall"
-          ]
+          ],
+          "image_url": "images/D_Q66_A.jpg",
+          "image_search": "matte black interior finish sample, non reflective black decor"
         },
         {
           "option_id": "D_Q66_B",
@@ -2798,7 +2959,9 @@
           "visual_tags": [
             "navy_blue",
             "deep_blue"
-          ]
+          ],
+          "image_url": "images/D_Q66_B.jpg",
+          "image_search": "navy blue upholstery fabric swatch, dark navy interior decor"
         },
         {
           "option_id": "D_Q66_C",
@@ -2806,7 +2969,9 @@
           "visual_tags": [
             "forest_green",
             "deep_green"
-          ]
+          ],
+          "image_url": "images/D_Q66_C.jpg",
+          "image_search": "deep green upholstery fabric swatch, dark green interior accents"
         },
         {
           "option_id": "D_Q66_D",
@@ -2814,7 +2979,9 @@
           "visual_tags": [
             "burgundy",
             "wine_red"
-          ]
+          ],
+          "image_url": "images/D_Q66_D.jpg",
+          "image_search": "burgundy fabric swatch, wine red interior accent decor"
         },
         {
           "option_id": "D_Q66_E",
@@ -2822,7 +2989,9 @@
           "visual_tags": [
             "charcoal_gray",
             "dark_gray"
-          ]
+          ],
+          "image_url": "images/D_Q66_E.jpg",
+          "image_search": "charcoal gray interior color swatch, dark gray fabric or decor"
         }
       ]
     },
@@ -2840,7 +3009,9 @@
           "visual_tags": [
             "emerald_green",
             "jewel_tone"
-          ]
+          ],
+          "image_url": "images/D_Q67_A.jpg",
+          "image_search": "emerald green interior accent, emerald chair or color swatch"
         },
         {
           "option_id": "D_Q67_B",
@@ -2848,7 +3019,9 @@
           "visual_tags": [
             "sapphire_blue",
             "royal_blue"
-          ]
+          ],
+          "image_url": "images/D_Q67_B.jpg",
+          "image_search": "sapphire blue interior accent, sapphire chair or color swatch"
         },
         {
           "option_id": "D_Q67_C",
@@ -2856,7 +3029,9 @@
           "visual_tags": [
             "mustard_yellow",
             "warm_bold"
-          ]
+          ],
+          "image_url": "images/D_Q67_C.jpg",
+          "image_search": "mustard yellow interior accent, mustard cushion in neutral room"
         },
         {
           "option_id": "D_Q67_D",
@@ -2864,7 +3039,9 @@
           "visual_tags": [
             "coral",
             "vibrant_accent"
-          ]
+          ],
+          "image_url": "images/D_Q67_D.jpg",
+          "image_search": "coral color interior accent, coral decor or fabric swatch"
         },
         {
           "option_id": "D_Q67_E",
@@ -2872,7 +3049,9 @@
           "visual_tags": [
             "purple",
             "rich_violet"
-          ]
+          ],
+          "image_url": "images/D_Q67_E.jpg",
+          "image_search": "purple interior accent, violet decor or fabric color swatch"
         }
       ]
     },
@@ -3234,7 +3413,9 @@
             "sage_olive_accents",
             "emerald_green_decor",
             "botanical_accent_color"
-          ]
+          ],
+          "image_url": "images/G_Q39_A.jpg",
+          "image_search": "living room green accent cushions, olive sage emerald chair and artwork"
         },
         {
           "option_id": "G_Q39_B",
@@ -3243,7 +3424,9 @@
             "navy_teal_accents",
             "blue_velvet_accent",
             "calm_blue_decor"
-          ]
+          ],
+          "image_url": "images/G_Q39_B.jpg",
+          "image_search": "living room blue accent cushions, navy teal dusty blue chair and artwork"
         },
         {
           "option_id": "G_Q39_C",
@@ -3252,7 +3435,9 @@
             "cognac_rust_accents",
             "terracotta_throw_pillows",
             "warm_spice_tones"
-          ]
+          ],
+          "image_url": "images/G_Q39_C.jpg",
+          "image_search": "living room rust terracotta cognac accents, warm cushions chair and artwork"
         },
         {
           "option_id": "G_Q39_D",
@@ -3261,7 +3446,9 @@
             "tonal_neutral_accents",
             "monochrome_layering",
             "subtle_color_harmony"
-          ]
+          ],
+          "image_url": "images/G_Q39_D.jpg",
+          "image_search": "calm neutral living room palette, beige ivory cushions and subtle decor"
         }
       ]
     },
